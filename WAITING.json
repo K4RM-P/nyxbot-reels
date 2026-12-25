@@ -108,6 +108,51 @@
   "why": "shows sample results, not real ones"
  },
  {
+  "order": 62,
+  "id": "98-knitted-month",
+  "video": "waiting/98-knitted-month.mp4",
+  "caption": "21 days. 21 stripes. Red wool on the red days.\n\nShe wears every one of them.\n\n#knitting #tradingbot #algotrading #dataart #buildinpublic",
+  "cover_ms": 15633,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 69,
+  "id": "87-fireworks",
+  "video": "waiting/87-fireworks.mp4",
+  "caption": "21 days. 21 fireworks. Bigger day, bigger bang.\n\nThe red days get a small pop.\n\n#fireworks #tradingbot #algotrading #daytrading #buildinpublic",
+  "cover_ms": 5967,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 71,
+  "id": "92-growth-rings",
+  "video": "waiting/92-growth-rings.mp4",
+  "caption": "21 days. 21 rings.\n\nRed rings are losing days. She keeps those in.\n\nStill growing.\n\n#tradingbot #algotrading #daytrading #dataart #buildinpublic",
+  "cover_ms": 15000,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 78,
+  "id": "84-city",
+  "video": "waiting/84-city.mp4",
+  "caption": "One day, one tower.\n\nThe red ones stay up too.\n\n#citylights #tradingbot #algotrading #daytrading #buildinpublic",
+  "cover_ms": 16200,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 88,
+  "id": "80-scoreboard",
+  "video": "waiting/80-scoreboard.mp4",
+  "caption": "Final score is in.\n\nBut the score isn’t the prize. The number after fees is.\n\nRematch tomorrow, 9:30.\n\n#tradingbot #algotrading #daytrading #scoreboard #buildinpublic",
+  "cover_ms": 12200,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
   "order": 90,
   "id": "75-the-leak",
   "video": "waiting/75-the-leak.mp4",

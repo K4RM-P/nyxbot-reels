@@ -120,6 +120,14 @@
   "ai_voice": false
  },
  {
+  "order": 23,
+  "id": "77-character-select",
+  "video": "videos/77-character-select.mp4",
+  "caption": "The Chaser. The Holder. The Guru. Or Nyx.\n\nWho do you play as? Be honest.\n\n#gaming #tradingbot #daytrading #tradingmemes #ai",
+  "cover_ms": 10533,
+  "ai_voice": false
+ },
+ {
   "order": 24,
   "id": "104-dinner",
   "video": "videos/104-dinner.mp4",
@@ -141,6 +149,14 @@
   "video": "videos/117-time-loop.mp4",
   "caption": "Same time. Same mistake. 46 days.\n\nThen someone said no.\n\nWhat’s your loop?\n\n#timeloop #storytime #daytrading #fomo #tradingbot",
   "cover_ms": 1167,
+  "ai_voice": false
+ },
+ {
+  "order": 28,
+  "id": "85-staff-badges",
+  "video": "videos/85-staff-badges.mp4",
+  "caption": "The Scout. The Judge. The Boss. The Runner. The Writer.\n\nAll of them are code.\n\nWho’s your favourite?\n\n#buildinpublic #tradingbot #ai #coding #algotrading",
+  "cover_ms": 7933,
   "ai_voice": false
  },
  {
@@ -168,6 +184,38 @@
   "ai_voice": false
  },
  {
+  "order": 32,
+  "id": "89-periodic-table",
+  "video": "videos/89-periodic-table.mp4",
+  "caption": "FOMO + Go Big = bang.\n\nStop + Patience = stable.\n\nWhich element are you?\n\n#chemistry #tradingpsychology #tradingbot #daytrading #learntotrade",
+  "cover_ms": 1967,
+  "ai_voice": false
+ },
+ {
+  "order": 34,
+  "id": "95-tug-of-war",
+  "video": "videos/95-tug-of-war.mp4",
+  "caption": "FOMO. Hype. Boredom. Revenge. Me.\n\nAll pulling the same way. She just let go.\n\nWho’s pulling you today?\n\n#tradingpsychology #fomo #tradingbot #daytrading #animation",
+  "cover_ms": 10733,
+  "ai_voice": false
+ },
+ {
+  "order": 35,
+  "id": "66-eye-test",
+  "video": "videos/66-eye-test.mp4",
+  "caption": "Most people stop reading at line 3.\n\nShe reads the last one first.\n\nWhere did you stop?\n\n#eyetest #challenge #tradingbot #daytrading #ai",
+  "cover_ms": 4067,
+  "ai_voice": false
+ },
+ {
+  "order": 36,
+  "id": "99-plant",
+  "video": "videos/99-plant.mp4",
+  "caption": "59 commits. 577 tests, all passed. One plant pot.\n\nFollow to watch her grow.\n\n#buildinpublic #coding #tradingbot #ai #timelapse",
+  "cover_ms": 15333,
+  "ai_voice": false
+ },
+ {
   "order": 37,
   "id": "118-explained-in-crayon",
   "video": "videos/118-explained-in-crayon.mp4",
@@ -189,6 +237,38 @@
   "video": "videos/38-tarot.mp4",
   "caption": "XIII THE FOMO: you will buy the top.\nXVI THE TOWER: you moved the stop.\n0 THE BRO: he has a tip. Run.\n\nWhich card are you?\n\n#tradinghumor #tarot #daytrading #tradingpsychology",
   "cover_ms": 4200,
+  "ai_voice": false
+ },
+ {
+  "order": 40,
+  "id": "81-whack-a-mole",
+  "video": "videos/81-whack-a-mole.mp4",
+  "caption": "9 bad trades. 1 plan. Don’t hit the wrong one.\n\nWhich one keeps popping up for you?\n\n#arcade #whackamole #tradingbot #daytrading #tradingpsychology",
+  "cover_ms": 4267,
+  "ai_voice": false
+ },
+ {
+  "order": 42,
+  "id": "86-wanted",
+  "video": "videos/86-wanted.mp4",
+  "caption": "FOMO. Revenge. Boredom. The Hot Tip.\n\n4 for 4. One still free. Any relation?\n\n#tradingpsychology #fomo #tradingbot #daytrading #tradingmemes",
+  "cover_ms": 3600,
+  "ai_voice": false
+ },
+ {
+  "order": 43,
+  "id": "91-iceberg",
+  "video": "videos/91-iceberg.mp4",
+  "caption": "“Wait.”\n\n67 patterns, 577 tests and 18,122 lines of code sit under that one word.\n\nShe does the deep part.\n\n#buildinpublic #coding #tradingbot #algotrading #ai",
+  "cover_ms": 19967,
+  "ai_voice": false
+ },
+ {
+  "order": 44,
+  "id": "97-silent-film",
+  "video": "videos/97-silent-film.mp4",
+  "caption": "A quiet night. A stranger. A hot tip.\n\nShe says no. Fin.\n\n#silentfilm #shortfilm #tradingbot #daytrading #tradingmemes",
+  "cover_ms": 6100,
   "ai_voice": false
  },
  {
@@ -221,6 +301,46 @@
   "video": "videos/72-bubble-wrap.mp4",
   "caption": "19 bad ideas. One plan.\n\nWhich one is yours?\n\n#satisfying #bubblewrap #tradingpsychology #tradingbot #daytrading",
   "cover_ms": 6433,
+  "ai_voice": false
+ },
+ {
+  "order": 50,
+  "id": "78-fridge-notes",
+  "video": "videos/78-fridge-notes.mp4",
+  "caption": "“I did 0 trades. You’re welcome.”\n\nWhat would she write you?\n\n#tradingbot #roommates #daytrading #funny #ai",
+  "cover_ms": 8867,
+  "ai_voice": false
+ },
+ {
+  "order": 51,
+  "id": "82-lighthouse",
+  "video": "videos/82-lighthouse.mp4",
+  "caption": "Every idea wants into the harbour.\n\nMost get turned away.\n\nSome nights nobody docks. That’s fine by her.\n\n#lighthouse #tradingbot #algotrading #daytrading #nightowl",
+  "cover_ms": 4300,
+  "ai_voice": false
+ },
+ {
+  "order": 52,
+  "id": "90-chess",
+  "video": "videos/90-chess.mp4",
+  "caption": "Me: 9 moves.\nNyx: 1. Check.\n\nHow many moves did you make today?\n\n#chess #tradingbot #daytrading #tradingpsychology #ai",
+  "cover_ms": 4767,
+  "ai_voice": false
+ },
+ {
+  "order": 53,
+  "id": "96-maze",
+  "video": "videos/96-maze.mp4",
+  "caption": "Purple to green. No lifting your finger.\n\nFour traps: Hype, Tip, Late, YOLO. Which one got you?\n\n#maze #puzzle #tradingbot #daytrading #brainteaser",
+  "cover_ms": 3633,
+  "ai_voice": false
+ },
+ {
+  "order": 54,
+  "id": "94-care-label",
+  "video": "videos/94-care-label.mp4",
+  "caption": "Do not chase.\nKeep size small.\nStop included.\nDo not hold overnight.\nDo not iron out a loss.\n\nWhich rule do you ignore?\n\n#tradingrules #riskmanagement #tradingbot #daytrading #learntotrade",
+  "cover_ms": 17133,
   "ai_voice": false
  },
  {
@@ -264,11 +384,35 @@
   "ai_voice": false
  },
  {
+  "order": 61,
+  "id": "93-magazine",
+  "video": "videos/93-magazine.mp4",
+  "caption": "Patience Weekly. Nope Magazine. Home by Four. Report Monthly.\n\nWhat’s your cover line?\n\n#magazine #tradingbot #ai #daytrading #tradingmemes",
+  "cover_ms": 3000,
+  "ai_voice": false
+ },
+ {
+  "order": 63,
+  "id": "88-fortune-cookies",
+  "video": "videos/88-fortune-cookies.mp4",
+  "caption": "“You will buy the top. Again.”\n\nWhich one did you get?\n\n#fortunecookie #tradingmemes #daytrading #tradingbot #funny",
+  "cover_ms": 4033,
+  "ai_voice": false
+ },
+ {
   "order": 64,
   "id": "73-bedtime-story",
   "video": "videos/73-bedtime-story.mp4",
   "caption": "Once upon a time, a stock went up.\n\nEveryone ran after it. One bot did not.\n\nSend it to someone who should be asleep.\n\n#bedtimestory #tradingbot #daytrading #tradingpsychology #cute",
   "cover_ms": 9800,
+  "ai_voice": false
+ },
+ {
+  "order": 65,
+  "id": "79-battery",
+  "video": "videos/79-battery.mp4",
+  "caption": "9:30: 100%.\n3:59: 1%.\n\nOne of us was fine all day.\n\nWhat’s yours at by lunch?\n\n#burnout #tradingbot #daytrading #tradingpsychology #relatable",
+  "cover_ms": 9533,
   "ai_voice": false
  },
  {
@@ -285,6 +429,14 @@
   "video": "videos/01-goddess-of-night.mp4",
   "caption": "In the Iliad, Zeus is furious and still holds back, because he does not want to anger Night.\n\nHer name is Nyx. So I gave it to my trading bot.\n\nWhat would you have called it?\n\n#tradingbot #algotrading #greekmythology #buildinpublic",
   "cover_ms": 1367,
+  "ai_voice": false
+ },
+ {
+  "order": 68,
+  "id": "83-crossword",
+  "video": "videos/83-crossword.mp4",
+  "caption": "Four clues. Beat her to the answer.\n\nHow many did you get?\n\n#crossword #puzzle #tradingbot #daytrading #learntotrade",
+  "cover_ms": 8167,
   "ai_voice": false
  },
  {
@@ -333,6 +485,14 @@
   "video": "videos/46-the-heist.mp4",
   "caption": "The plan:\n1. look like a setup\n2. act confident\n3. don’t mention the stop\n\nCaught. Could you sneak one past her?\n\n#tradingbot #daytrading #riskmanagement #stoploss #heist",
   "cover_ms": 700,
+  "ai_voice": false
+ },
+ {
+  "order": 77,
+  "id": "76-how-to-draw",
+  "video": "videos/76-how-to-draw.mp4",
+  "caption": "Four steps.\n\n1. The entry.\n2. The stop.\n3. The target.\n4. Put the pencil down.\n\nWhich step do you skip?\n\n#learntotrade #tradingbot #daytrading #stoploss #drawing",
+  "cover_ms": 10033,
   "ai_voice": false
  },
  {
@@ -509,6 +669,14 @@
   "video": "videos/44-launch-scrubbed.mp4",
   "caption": "SETUP: go.\nSTOP: go.\nDATA: go.\nSPREAD: no go.\n\nLaunch scrubbed. One no is enough. Would you have launched it?\n\n#tradingbot #riskmanagement #daytrading #algotrading",
   "cover_ms": 9667,
+  "ai_voice": false
+ },
+ {
+  "order": 105,
+  "id": "37-not-a-slot-machine",
+  "video": "videos/37-not-a-slot-machine.mp4",
+  "caption": "PULL. PULL. PULL!!!!\n\nShe unplugged it.\n\nRules, not reels. Tag the friend who says “one more”.\n\n#tradingpsychology #overtrading #daytrading #tradingbot",
+  "cover_ms": 900,
   "ai_voice": false
  },
  {
