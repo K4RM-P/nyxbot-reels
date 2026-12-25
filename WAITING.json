@@ -124,5 +124,23 @@
   "cover_ms": 9600,
   "ai_voice": false,
   "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 128,
+  "id": "30-zoom-out",
+  "video": "waiting/30-zoom-out.mp4",
+  "caption": "She lost today.\n\nZoom out.\n\nOne day is noise. The rules are the plan.\n\n#tradingbot #algotrading #daytrading #tradingjourney",
+  "cover_ms": 11600,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 129,
+  "id": "40-greatest-hits",
+  "video": "waiting/40-greatest-hits.mp4",
+  "caption": "1. PATIENCE\n2. SKIP IT AGAIN\n3. OUT BY FOUR\n4. THE FLOP\n\nShe keeps the flops on the record. Name her next album.\n\n#tradingbot #algotrading #tradingjourney #daytrading",
+  "cover_ms": 4433,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
  }
 ]

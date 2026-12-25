@@ -160,11 +160,43 @@
   "ai_voice": false
  },
  {
+  "order": 39,
+  "id": "38-tarot",
+  "video": "videos/38-tarot.mp4",
+  "caption": "XIII THE FOMO: you will buy the top.\nXVI THE TOWER: you moved the stop.\n0 THE BRO: he has a tip. Run.\n\nWhich card are you?\n\n#tradinghumor #tarot #daytrading #tradingpsychology",
+  "cover_ms": 4200,
+  "ai_voice": false
+ },
+ {
   "order": 48,
   "id": "23-swipe-left",
   "video": "videos/23-swipe-left.mp4",
   "caption": "HOT TIP, 3 min old. \"My cousin says it's huge.\"\nNOPE.\n\nEvery reason she says no is a real rule. Every profile is, sadly, realistic.\n\nWhich one have you dated?\n\n#tradinghumor #daytrading #tradingbot #redflags",
   "cover_ms": 1400,
+  "ai_voice": false
+ },
+ {
+  "order": 56,
+  "id": "50-fifty-nos",
+  "video": "videos/50-fifty-nos.mp4",
+  "caption": "“just one trade?” no.\n“my cousin said” no.\n“pretty please?” no.\n“a planned setup, with a stop?” send it to the risk check.\n\nAsk her something.\n\n#tradingbot #daytrading #tradinghumor #tradingpsychology",
+  "cover_ms": 700,
+  "ai_voice": false
+ },
+ {
+  "order": 59,
+  "id": "35-weather-report",
+  "video": "videos/35-weather-report.mp4",
+  "caption": "MON: up?\nTUE: down?\nFRI: not me.\n\nNobody can predict this, so she brings an umbrella. Don’t predict. Prepare.\n\n#stockmarket #daytrading #tradingbot #stoploss",
+  "cover_ms": 1300,
+  "ai_voice": false
+ },
+ {
+  "order": 66,
+  "id": "43-fight-night",
+  "video": "videos/43-fight-night.mp4",
+  "caption": "FOMO. Reach: your savings. Fears: a plan.\n\nK.O. by rulebook. Who should she fight next?\n\n#tradingpsychology #fomo #tradingbot #daytrading",
+  "cover_ms": 800,
   "ai_voice": false
  },
  {
@@ -184,11 +216,59 @@
   "ai_voice": false
  },
  {
+  "order": 76,
+  "id": "46-the-heist",
+  "video": "videos/46-the-heist.mp4",
+  "caption": "The plan:\n1. look like a setup\n2. act confident\n3. don’t mention the stop\n\nCaught. Could you sneak one past her?\n\n#tradingbot #daytrading #riskmanagement #stoploss #heist",
+  "cover_ms": 700,
+  "ai_voice": false
+ },
+ {
+  "order": 80,
+  "id": "39-lie-detector",
+  "video": "videos/39-lie-detector.mp4",
+  "caption": "“Ever trade out of anger?”\n“What’s anger?”\n\nThen it was my turn. The machine did not survive.\n\nWhat would she catch you on?\n\n#tradingpsychology #tradingbot #daytrading #tradinghumor",
+  "cover_ms": 1200,
+  "ai_voice": false
+ },
+ {
+  "order": 81,
+  "id": "28-boss-level",
+  "video": "videos/28-boss-level.mp4",
+  "caption": "Final boss: me, at 2 PM, moving the stop “just a little”.\n\nWhat’s your final boss?\n\n#tradingpsychology #tradingbot #pixelart #daytrading #gamedev",
+  "cover_ms": 1000,
+  "ai_voice": false
+ },
+ {
+  "order": 82,
+  "id": "42-trader-dictionary",
+  "video": "videos/42-trader-dictionary.mp4",
+  "caption": "“I’m in it long term now”: the trade went red.\n“Small position”: it was not.\n\nAdd a word in the comments.\n\n#tradinghumor #daytrading #stockmarket #tradingpsychology",
+  "cover_ms": 4033,
+  "ai_voice": false
+ },
+ {
   "order": 83,
   "id": "22-ten-seconds-left",
   "video": "videos/22-ten-seconds-left.mp4",
   "caption": "3:59:50. Your hands are shaking. Hers don't exist.\n\nnyxBOT closes everything before the market does and holds nothing overnight.\n\nDid you check your open trades?\n\n#daytrading #tradingbot #marketclose #tradingpsychology",
   "cover_ms": 600,
+  "ai_voice": false
+ },
+ {
+  "order": 89,
+  "id": "47-off-switch",
+  "video": "videos/47-off-switch.mp4",
+  "caption": "What if she goes rogue? There’s a switch.\n\nOrders cancelled. Positions closed. Locked until I say so.\n\nShe trades. I hold the switch.\n\n#tradingbot #aitrading #killswitch #riskmanagement",
+  "cover_ms": 500,
+  "ai_voice": false
+ },
+ {
+  "order": 91,
+  "id": "33-the-elevator",
+  "video": "videos/33-the-elevator.mp4",
+  "caption": "A losing trade is an elevator going down.\n\nShe picks her floor before she gets in. Which floor do you get off at?\n\n#stoploss #riskmanagement #daytrading #tradingpsychology",
+  "cover_ms": 1200,
   "ai_voice": false
  },
  {
@@ -200,10 +280,42 @@
   "ai_voice": false
  },
  {
+  "order": 93,
+  "id": "36-take-the-exit",
+  "video": "videos/36-take-the-exit.mp4",
+  "caption": "“In 200 feet, take the exit.”\n“Nah, it’ll bounce.”\n\nShe sets the exit before she drives. Where’s yours?\n\n#stoploss #riskmanagement #daytrading #tradinghumor",
+  "cover_ms": 1400,
+  "ai_voice": false
+ },
+ {
+  "order": 95,
+  "id": "41-marble-run",
+  "video": "videos/41-marble-run.mp4",
+  "caption": "15 trade ideas roll in.\nEvery gate can say no.\n\nWatch the violet one. Which gate gets your trades?\n\n#satisfying #marblerun #tradingbot #daytrading #riskmanagement",
+  "cover_ms": 2200,
+  "ai_voice": false
+ },
+ {
+  "order": 96,
+  "id": "49-x-ray",
+  "video": "videos/49-x-ray.mp4",
+  "caption": "Stop-loss? Not found.\nA reason? Not found.\nA plan? Not found.\nVibes? Full.\n\nBag removed. Scan your last trade. Honestly.\n\n#daytrading #tradingpsychology #tradingbot #hottip",
+  "cover_ms": 3733,
+  "ai_voice": false
+ },
+ {
   "order": 97,
   "id": "19-lights-out",
   "video": "videos/19-lights-out.mp4",
   "caption": "Bad day at work? Stay late. That works in an office. In trading it is how accounts disappear.\n\nnyxBOT has a daily loss limit. When she hits it, the lights go off until tomorrow.\n\nWhen did you last walk away on time?\n\n#tradingpsychology #riskmanagement #tradingbot #revengetrading",
+  "cover_ms": 1200,
+  "ai_voice": false
+ },
+ {
+  "order": 99,
+  "id": "26-job-interview",
+  "video": "videos/26-job-interview.mp4",
+  "caption": "“Biggest weakness?”\n“I follow rules.”\n\nShe answered five questions and got the job. What would you ask her?\n\n#tradingbot #buildinpublic #daytrading #jobinterview",
   "cover_ms": 1200,
   "ai_voice": false
  },
@@ -213,6 +325,30 @@
   "video": "videos/04-she-says-no.mp4",
   "caption": "Before nyxBOT can place a trade, it has to survive the risk manager. There are 31 places in that code where the answer can be no.\n\nIf it passes, it gets sealed. Change one number after that and it is refused.\n\nWould your last trade get past her?\n\n#riskmanagement #tradingbot #algotrading #daytrading",
   "cover_ms": 700,
+  "ai_voice": false
+ },
+ {
+  "order": 102,
+  "id": "48-group-chat-karaoke",
+  "video": "videos/48-group-chat-karaoke.mp4",
+  "caption": "“i bought the top and i know, i know”\n\nTrack 4 is Nyx. She has one line.\n\nTag the friend who sings this.\n\n#fomo #tradinghumor #daytrading #karaoke",
+  "cover_ms": 4500,
+  "ai_voice": false
+ },
+ {
+  "order": 103,
+  "id": "31-museum",
+  "video": "videos/31-museum.mp4",
+  "caption": "THE STOP HE MOVED, “just a little”.\nMedium: hope on canvas.\n\nWhich painting is yours? Tag the artist.\n\n#tradinghumor #tradingpsychology #daytrading #tradingbot",
+  "cover_ms": 7400,
+  "ai_voice": false
+ },
+ {
+  "order": 104,
+  "id": "44-launch-scrubbed",
+  "video": "videos/44-launch-scrubbed.mp4",
+  "caption": "SETUP: go.\nSTOP: go.\nDATA: go.\nSPREAD: no go.\n\nLaunch scrubbed. One no is enough. Would you have launched it?\n\n#tradingbot #riskmanagement #daytrading #algotrading",
+  "cover_ms": 9667,
   "ai_voice": false
  },
  {
@@ -237,6 +373,30 @@
   "video": "videos/18-she-needs-permission.mp4",
   "caption": "She finds it. She asks. You decide.\n\nIn semi mode nyxBOT sends you the trade with Approve and Skip. If you approve, the risk rules check it one more time.\n\nALERT, SEMI or AUTO: which one would you pick?\n\n#pov #tradingbot #daytrading #algotrading",
   "cover_ms": 2200,
+  "ai_voice": false
+ },
+ {
+  "order": 109,
+  "id": "45-bad-trade-recipe",
+  "video": "videos/45-bad-trade-recipe.mp4",
+  "caption": "1 hot tip, from a stranger\n2 cups of FOMO\n0 stop-losses\nA pinch of “just this once”\n\nServes: nobody. Send this to a bad cook.\n\n#tradinghumor #daytrading #stoploss #recipe",
+  "cover_ms": 900,
+  "ai_voice": false
+ },
+ {
+  "order": 110,
+  "id": "29-security-footage",
+  "video": "videos/29-security-footage.mp4",
+  "caption": "6 hours of footage.\nOne fly. One blink. One trade.\n\nBoring is the strategy. How many trades did you take today?\n\n#tradingbot #overtrading #daytrading #tradingpsychology",
+  "cover_ms": 900,
+  "ai_voice": false
+ },
+ {
+  "order": 111,
+  "id": "34-departures",
+  "video": "videos/34-departures.mp4",
+  "caption": "09:41 LATE CHASE: CANCELLED\n10:12 HOT TIP: CANCELLED\n12:05 FOMO: CANCELLED\n\nNo exit row, no takeoff. Was your last trade cleared to fly?\n\n#tradingbot #daytrading #tradingpsychology #riskmanagement",
+  "cover_ms": 10200,
   "ai_voice": false
  },
  {
@@ -269,6 +429,22 @@
   "video": "videos/25-ultramax.mp4",
   "caption": "PASSIVE. AMBIENT. MEDIUM. AGGRESSIVE. ULTRAMAX.\n\nThe top two are for practice only. The code refuses them with real money.\n\nWhich one are you? Be honest.\n\n#riskmanagement #tradingbot #daytrading #algotrading",
   "cover_ms": 1300,
+  "ai_voice": false
+ },
+ {
+  "order": 116,
+  "id": "32-nutrition-facts",
+  "video": "videos/32-nutrition-facts.mp4",
+  "caption": "Feelings: 0 g.\nWays to say no: 31.\nOvernight trades: 0.\n\nWarning: may cause boredom. That’s the point.\n\nSave this and read the label on yours.\n\n#tradingbot #algotrading #daytrading #riskmanagement",
+  "cover_ms": 8200,
+  "ai_voice": false
+ },
+ {
+  "order": 117,
+  "id": "27-the-nightly-nyx",
+  "video": "videos/27-the-nightly-nyx.mp4",
+  "caption": "LOCAL BOT DOES NOTHING. AGAIN.\n\nShe writes a report every night, even on the boring days. Drop tomorrow’s headline in the comments.\n\n#tradingbot #algotrading #buildinpublic #tradinghumor",
+  "cover_ms": 1800,
   "ai_voice": false
  },
  {
