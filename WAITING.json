@@ -99,6 +99,42 @@
   "why": "shows sample results, not real ones"
  },
  {
+  "order": 58,
+  "id": "70-rollercoaster",
+  "video": "waiting/70-rollercoaster.mp4",
+  "caption": "Hands up.\n\nThe track is the account, day by day. Even the drops.\n\nGo again?\n\n#rollercoaster #tradingbot #daytrading #algotrading #buildinpublic",
+  "cover_ms": 7900,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 90,
+  "id": "75-the-leak",
+  "video": "waiting/75-the-leak.mp4",
+  "caption": "Before costs is the number people post.\n\nAfter costs is the number that counts.\n\nAsk for the smaller number.\n\n#tradingbot #tradingfees #algotrading #daytrading #buildinpublic",
+  "cover_ms": 7200,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 98,
+  "id": "65-sounds-like",
+  "video": "waiting/65-sounds-like.mp4",
+  "caption": "Every day is one note. High = won. Low = lost.\n\nEven the low notes stay in.\n\n#tradingbot #algotrading #sonification #daytrading #buildinpublic",
+  "cover_ms": 6167,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 100,
+  "id": "58-constellation",
+  "video": "waiting/58-constellation.mp4",
+  "caption": "One star for every trade. The red ones too.\n\nShe doesn’t erase them.\n\n#tradingbot #algotrading #daytrading #buildinpublic #stars",
+  "cover_ms": 12300,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
   "order": 125,
   "id": "20-the-receipt",
   "video": "waiting/20-the-receipt.mp4",

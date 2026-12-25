@@ -104,6 +104,14 @@
   "ai_voice": false
  },
  {
+  "order": 19,
+  "id": "60-meet-nyx",
+  "video": "videos/60-meet-nyx.mp4",
+  "caption": "Meet Nyx.\n\nExit first. You pick the mode. Home by four. One button stops everything.\n\nTrades in the dark. Shows its work. Good one to pin.\n\n#tradingbot #ai #daytrading #algotrading #buildinpublic",
+  "cover_ms": 4000,
+  "ai_voice": false
+ },
+ {
   "order": 21,
   "id": "113-whos-driving",
   "video": "videos/113-whos-driving.mp4",
@@ -152,11 +160,27 @@
   "ai_voice": false
  },
  {
+  "order": 31,
+  "id": "63-staring-contest",
+  "video": "videos/63-staring-contest.mp4",
+  "caption": "10 seconds. You vs. her.\n\nHow long did you last?\n\n#dontblink #challenge #tradingbot #ai #daytrading",
+  "cover_ms": 6267,
+  "ai_voice": false
+ },
+ {
   "order": 37,
   "id": "118-explained-in-crayon",
   "video": "videos/118-explained-in-crayon.mp4",
   "caption": "The market is a playground. Nyx checks the slide.\n\nSend it to someone who asks “so what IS it?”\n\n#explainlikeim5 #crayon #animation #tradingbot #investing",
   "cover_ms": 2667,
+  "ai_voice": false
+ },
+ {
+  "order": 38,
+  "id": "74-bingo",
+  "video": "videos/74-bingo.mp4",
+  "caption": "Count yours. I got 16.\n\nNyx got 1. It was the free space.\n\nWhat’s your score? 0 = liar.\n\n#bingo #tradingmemes #daytrading #tradingbot #relatable",
+  "cover_ms": 8267,
   "ai_voice": false
  },
  {
@@ -168,11 +192,43 @@
   "ai_voice": false
  },
  {
+  "order": 46,
+  "id": "51-dominoes",
+  "video": "videos/51-dominoes.mp4",
+  "caption": "One loss. “I’ll wait.” Add more. Revenge. One more. Rent.\n\nSame loss, one stop: *clunk*.\n\nHow far does your chain go?\n\n#satisfying #dominoes #stoploss #riskmanagement #daytrading",
+  "cover_ms": 3733,
+  "ai_voice": false
+ },
+ {
+  "order": 47,
+  "id": "68-boring-superhero",
+  "video": "videos/68-boring-superhero.mp4",
+  "caption": "Power 1: waiting.\nPower 2: refusing.\nPower 3: going home.\n\nTo be continued. 9:30 tomorrow.\n\n#comic #superhero #tradingbot #daytrading #ai",
+  "cover_ms": 1467,
+  "ai_voice": false
+ },
+ {
   "order": 48,
   "id": "23-swipe-left",
   "video": "videos/23-swipe-left.mp4",
   "caption": "HOT TIP, 3 min old. \"My cousin says it's huge.\"\nNOPE.\n\nEvery reason she says no is a real rule. Every profile is, sadly, realistic.\n\nWhich one have you dated?\n\n#tradinghumor #daytrading #tradingbot #redflags",
   "cover_ms": 1400,
+  "ai_voice": false
+ },
+ {
+  "order": 49,
+  "id": "72-bubble-wrap",
+  "video": "videos/72-bubble-wrap.mp4",
+  "caption": "19 bad ideas. One plan.\n\nWhich one is yours?\n\n#satisfying #bubblewrap #tradingpsychology #tradingbot #daytrading",
+  "cover_ms": 6433,
+  "ai_voice": false
+ },
+ {
+  "order": 55,
+  "id": "56-how-tall",
+  "video": "videos/56-how-tall.mp4",
+  "caption": "If I printed my bot...\n\nTaller than me. Taller than a giraffe. Taller than the Statue of Liberty. 18,122 lines, 76.7 metres.\n\nHow tall is your project?\n\n#coding #buildinpublic #sizecomparison #tradingbot #ai",
+  "cover_ms": 13800,
   "ai_voice": false
  },
  {
@@ -184,11 +240,35 @@
   "ai_voice": false
  },
  {
+  "order": 57,
+  "id": "61-heart-rate",
+  "video": "videos/61-heart-rate.mp4",
+  "caption": "Order filled. It dips. It dips again.\n\nMine: through the roof. Hers: 0.\n\nWhat’s yours right now?\n\n#tradingbot #daytrading #tradingpsychology #relatable #ai",
+  "cover_ms": 10500,
+  "ai_voice": false
+ },
+ {
   "order": 59,
   "id": "35-weather-report",
   "video": "videos/35-weather-report.mp4",
   "caption": "MON: up?\nTUE: down?\nFRI: not me.\n\nNobody can predict this, so she brings an umbrella. Don’t predict. Prepare.\n\n#stockmarket #daytrading #tradingbot #stoploss",
   "cover_ms": 1300,
+  "ai_voice": false
+ },
+ {
+  "order": 60,
+  "id": "55-guilty",
+  "video": "videos/55-guilty.mp4",
+  "caption": "Exhibit A: it opened 4 minutes after a loss.\nExhibit B: no stop, no plan.\nExhibit C: its reason was “grrr”.\n\nGuilty. Who should she try next?\n\n#revengetrading #tradingpsychology #tradinghumor #tradingbot",
+  "cover_ms": 1967,
+  "ai_voice": false
+ },
+ {
+  "order": 64,
+  "id": "73-bedtime-story",
+  "video": "videos/73-bedtime-story.mp4",
+  "caption": "Once upon a time, a stock went up.\n\nEveryone ran after it. One bot did not.\n\nSend it to someone who should be asleep.\n\n#bedtimestory #tradingbot #daytrading #tradingpsychology #cute",
+  "cover_ms": 9800,
   "ai_voice": false
  },
  {
@@ -216,11 +296,51 @@
   "ai_voice": false
  },
  {
+  "order": 72,
+  "id": "59-577-exams",
+  "video": "videos/59-577-exams.mp4",
+  "caption": "Will she trade without a stop? No.\nWill she cheat if I ask nicely? No.\nWill she halt when I say halt? Yes.\n\n577 out of 577. Zero cramming.\n\n#coding #softwaretesting #tradingbot #buildinpublic #ai",
+  "cover_ms": 16367,
+  "ai_voice": false
+ },
+ {
+  "order": 73,
+  "id": "69-unboxing",
+  "video": "videos/69-unboxing.mp4",
+  "caption": "In the box: one stop-loss, one mode dial, one off switch, one nightly report.\n\nAnd the manual. Very short read.\n\n#unboxing #tradingbot #buildinpublic #satisfying #ai",
+  "cover_ms": 1333,
+  "ai_voice": false
+ },
+ {
+  "order": 74,
+  "id": "64-nesting-dolls",
+  "video": "videos/64-nesting-dolls.mp4",
+  "caption": "The face. The eyes. The brain. The notebook.\n\nThe smallest one is the boss.\n\nName her.\n\n#tradingbot #buildinpublic #coding #ai #satisfying",
+  "cover_ms": 1333,
+  "ai_voice": false
+ },
+ {
+  "order": 75,
+  "id": "71-pit-stop",
+  "video": "videos/71-pit-stop.mp4",
+  "caption": "Stop. Spread. Size. Data.\n\nMiss one check and you stay in the garage.\n\nWho’s on your pit crew?\n\n#racing #tradingbot #algotrading #daytrading #ai",
+  "cover_ms": 6333,
+  "ai_voice": false
+ },
+ {
   "order": 76,
   "id": "46-the-heist",
   "video": "videos/46-the-heist.mp4",
   "caption": "The plan:\n1. look like a setup\n2. act confident\n3. don’t mention the stop\n\nCaught. Could you sneak one past her?\n\n#tradingbot #daytrading #riskmanagement #stoploss #heist",
   "cover_ms": 700,
+  "ai_voice": false
+ },
+ {
+  "order": 79,
+  "id": "54-nature-documentary",
+  "video": "videos/54-nature-documentary.mp4",
+  "caption": "“The herd has seen a green candle. It does not know why it is running.”\n\nBut look. In the dark: the Nyx.\n\nHerd or hunter?\n\n#tradinghumor #daytrading #fomo #tradingbot #naturedocumentary",
+  "cover_ms": 3933,
   "ai_voice": false
  },
  {
@@ -256,6 +376,38 @@
   "ai_voice": false
  },
  {
+  "order": 84,
+  "id": "67-safety-card",
+  "video": "videos/67-safety-card.mp4",
+  "caption": "This trade has three exits.\n\nOne if she’s wrong. One if she’s right. One if it’s just boring.\n\nNo exit? No take-off.\n\n#tradingbot #daytrading #riskmanagement #learntotrade #aviation",
+  "cover_ms": 6667,
+  "ai_voice": false
+ },
+ {
+  "order": 85,
+  "id": "53-shell-game",
+  "video": "videos/53-shell-game.mp4",
+  "caption": "Which cup? Comment before she lifts.\n\nNyx doesn’t guess. She looks under all 3.\n\n#shellgame #tradingbot #daytrading #challenge",
+  "cover_ms": 2367,
+  "ai_voice": false
+ },
+ {
+  "order": 86,
+  "id": "57-the-seal",
+  "video": "videos/57-the-seal.mp4",
+  "caption": "Risk check passed. Signed. Locked.\n\nThen someone adds two zeros.\n\nSeal broken. Order refused. Even from me.\n\n#tradingbot #cybersecurity #algotrading #buildinpublic",
+  "cover_ms": 5000,
+  "ai_voice": false
+ },
+ {
+  "order": 87,
+  "id": "62-metro-map",
+  "video": "videos/62-metro-map.mp4",
+  "caption": "Data. Pattern. Score. Risk. Order. Home.\n\nMost trains get cancelled at the fourth stop.\n\nMind the stop.\n\n#tradingbot #algotrading #infographic #buildinpublic #daytrading",
+  "cover_ms": 1233,
+  "ai_voice": false
+ },
+ {
   "order": 89,
   "id": "47-off-switch",
   "video": "videos/47-off-switch.mp4",
@@ -285,6 +437,14 @@
   "video": "videos/36-take-the-exit.mp4",
   "caption": "“In 200 feet, take the exit.”\n“Nah, it’ll bounce.”\n\nShe sets the exit before she drives. Where’s yours?\n\n#stoploss #riskmanagement #daytrading #tradinghumor",
   "cover_ms": 1400,
+  "ai_voice": false
+ },
+ {
+  "order": 94,
+  "id": "52-spot-the-difference",
+  "video": "videos/52-spot-the-difference.mp4",
+  "caption": "One difference. Five counts.\n\nTop picture: hope. Bottom picture: a plan.\n\nHow many seconds did it take you?\n\n#spotthedifference #puzzle #daytrading #stoploss",
+  "cover_ms": 3000,
   "ai_voice": false
  },
  {
