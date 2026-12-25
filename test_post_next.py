@@ -28,8 +28,10 @@ class Fake(BaseHTTPRequestHandler):
                 w.puts += 1; w.files[f] = base64.b64decode(d["content"]); return self.send({"content": {"sha": w.sha(f)}})
             if f not in w.files: return self.send({"message": "Not Found"}, 404)
             return self.send(w.files[f] if "raw" in self.headers["Accept"] else {"sha": w.sha(f), "content": base64.b64encode(w.files[f]).decode()})
-        assert self.headers["Authorization"] == "Bearer " + TOKEN
-        q = dict(urllib.parse.parse_qsl(body.decode() if m == "POST" else u.query)); p = p.removeprefix("/v27.0/")
+        if self.headers["Authorization"] != "Bearer " + TOKEN: return self.send({"error": "bad token"}, 401)
+        if p.startswith("/" + ("ig" if w.unified else "fb")): return self.send({"error": "bad token"}, 400)
+        q = dict(urllib.parse.parse_qsl(body.decode() if m == "POST" else u.query)); p = p.split("/v27.0/")[1]
+        if p == "me/assigned_instagram_accounts": return self.send({"data": [{"id": "5", "username": "other"}, {"id": "77", "username": "nyxBOT"}]})
         if p == "me": return self.send({"data": [{"user_id": "77", "username": "nyxBOT"}]} if w.wrapped else {"user_id": "77", "username": "nyxBOT"})
         if p == "77/media": w.container = f"c{len(w.made)}"; w.made.append(q); return self.send({"id": w.container})
         if p == "77/media_publish":
@@ -42,7 +44,7 @@ class World:
     def __init__(self):
         reel = lambda n, ai=False: dict(order=n, id=f"r{n}", video=f"videos/r{n}.mp4", caption=f"Caption {n} “hi”\n\n#a", cover_ms=900 + n, ai_voice=ai)
         self.files = {"POSTING.json": json.dumps([reel(3), reel(2, ai=True)]).encode(), "videos/r2.mp4": b"two", "videos/r3.mp4": b"three"}
-        self.made, self.live, self.status, self.public, self.wrapped = [], [], ["IN_PROGRESS", "FINISHED"], True, False
+        self.made, self.live, self.status, self.public, self.wrapped, self.unified = [], [], ["IN_PROGRESS", "FINISHED"], True, False, True
         self.container, self.publish, self.puts, self.fail_log_after = None, "ok", 0, None
 
     def sha(self, f): return str(hash(self.files[f])) if f in self.files else None
@@ -51,7 +53,7 @@ class World:
 
 server = ThreadingHTTPServer(("127.0.0.1", 0), Fake); threading.Thread(target=server.serve_forever, daemon=True).start()
 base = f"http://127.0.0.1:{server.server_port}"
-os.environ.update(GRAPH_URL=base + "/v27.0", RAW_URL=base, GITHUB_API_URL=base, POLL_SECONDS="0", IG_ACCESS_TOKEN=TOKEN, IG_USERNAME="@nyxBOT", GITHUB_TOKEN="gh", GITHUB_REPOSITORY="o/r")
+os.environ.update(UNIFIED_URL=base + "/fb/v27.0", INSTAGRAM_URL=base + "/ig/v27.0", RAW_URL=base, GITHUB_API_URL=base, POLL_SECONDS="0", IG_ACCESS_TOKEN=TOKEN, IG_USERNAME="@nyxBOT", GITHUB_TOKEN="gh", GITHUB_REPOSITORY="o/r")
 import post_next as pn
 
 
@@ -115,11 +117,17 @@ class Tests(unittest.TestCase):
         self.assertEqual(W.made, [])
 
     def test_both_account_answer_shapes(self):
-        W.wrapped = True; run("once"); self.assertEqual(W.live, ["c0"])
+        W.unified = False; run("once"); W.wrapped = True; run("once"); self.assertEqual(W.live, ["c0", "c1"])
+
+    def test_bad_token_is_explained(self):
+        os.environ["IG_ACCESS_TOKEN"] = "expired"
+        try:
+            with self.assertRaisesRegex(pn.Stop, "not accepted"): run("once")
+        finally: os.environ["IG_ACCESS_TOKEN"] = TOKEN
 
     def test_wrong_account_is_refused(self):
         os.environ["IG_USERNAME"] = "someone_else"
-        with self.assertRaisesRegex(pn.Stop, "belongs to"): run("once")
+        with self.assertRaisesRegex(pn.Stop, "IG_USERNAME says"): run("once")
         self.assertEqual(W.made, [])
 
 

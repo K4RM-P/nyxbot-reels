@@ -13,7 +13,7 @@ In Settings, Secrets and variables, Actions:
 
 | Kind | Name | Value |
 |---|---|---|
-| Secret | `IG_ACCESS_TOKEN` | the Instagram access token, valid for 60 days |
+| Secret | `IG_ACCESS_TOKEN` | the Instagram access token |
 | Variable | `IG_USERNAME` | the Instagram name |
 | Variable | `POSTING` | `on` to run the schedule, `off` to pause |
 

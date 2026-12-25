@@ -11,7 +11,10 @@ import base64, datetime as dt, json, os, sys, time, urllib.error, urllib.parse, 
 from zoneinfo import ZoneInfo
 
 ZONE, SLOTS, SLOT_OPEN = ZoneInfo("America/Toronto"), (8, 10, 12, 14, 16), dt.timedelta(minutes=110)
-GRAPH = os.environ.get("GRAPH_URL", "https://graph.instagram.com/v27.0")
+# Tokens from "API setup with Unified login" work on the first address, tokens from "Instagram login" on the second.
+UNIFIED = os.environ.get("UNIFIED_URL", "https://graph.facebook.com/v27.0")
+INSTAGRAM = os.environ.get("INSTAGRAM_URL", "https://graph.instagram.com/v27.0")
+GRAPH = UNIFIED  # account() picks the right one
 RAW = os.environ.get("RAW_URL", "https://raw.githubusercontent.com")
 GITHUB = os.environ.get("GITHUB_API_URL", "https://api.github.com")
 POLL = float(os.environ.get("POLL_SECONDS", "20"))
@@ -77,11 +80,21 @@ def account():
     want = os.environ.get("IG_USERNAME", "").lstrip("@").lower()
     if not want:
         raise Stop("Set the IG_USERNAME variable to the Instagram name to post to.")
-    me = graph("GET", "me", fields="user_id,username")
-    me = me["data"][0] if me.get("data") else me
-    if me["username"].lower() != want:
-        raise Stop(f"The access token belongs to @{me['username']}, but IG_USERNAME says @{want}.")
-    return me["user_id"], want
+    global GRAPH
+    found, errors = {}, []
+    for GRAPH, path, fields in ((UNIFIED, "me/assigned_instagram_accounts", "id,username"), (INSTAGRAM, "me", "user_id,username")):
+        try:
+            d = graph("GET", path, fields=fields)
+        except Stop as e:
+            errors.append(str(e))
+            continue
+        for a in d["data"] if "data" in d else [d]:
+            found[a["username"].lower()] = a.get("user_id") or a["id"]
+        if want in found:
+            return found[want], want
+    if found:
+        raise Stop(f"The access token reaches @{', @'.join(sorted(found))}, but IG_USERNAME says @{want}.")
+    raise Stop("The access token was not accepted. " + " | ".join(errors))
 
 
 def link(reel):
