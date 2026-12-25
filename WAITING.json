@@ -1,0 +1,128 @@
+[
+ {
+  "order": 1,
+  "id": "106-they-laughed",
+  "video": "waiting/106-they-laughed.mp4",
+  "caption": "“Give up.” “Get a real job.” “It’s all luck.”\n\nOne year later, the door goes up.\n\nWho laughed at you?\n\n#motivation #underdog #daytrading #tradingbot #storytime",
+  "cover_ms": 1267,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 3,
+  "id": "122-how-tall-you-are",
+  "video": "waiting/122-how-tall-you-are.mp4",
+  "caption": "In this town, your stocks decide how tall you are.\n\nKyle was taller than the bank for nine minutes. Now he lives in a shoe.\n\nHow tall are you today?\n\n#inthistown #storytime #3danimation #tradingbot #stocks",
+  "cover_ms": 1300,
+  "ai_voice": true,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 4,
+  "id": "128-the-trader-sleeps",
+  "video": "waiting/128-the-trader-sleeps.mp4",
+  "caption": "The trader sleeps. nyxBOT keeps earning.\n\nGood night.\n\n#daytrading #tradingbot #trader #trading #nightowl",
+  "cover_ms": 6000,
+  "ai_voice": false,
+  "why": "suggests it earns money, no real results yet"
+ },
+ {
+  "order": 10,
+  "id": "121-no-school",
+  "video": "waiting/121-no-school.mp4",
+  "caption": "No school is gonna get u this.\n\nStart day trading with @nyxBOT.\n\n#daytrading #tradingbot #trader #trading #mindset",
+  "cover_ms": 9000,
+  "ai_voice": false,
+  "why": "suggests it earns money, no real results yet"
+ },
+ {
+  "order": 16,
+  "id": "107-group-chat-comeback",
+  "video": "waiting/107-group-chat-comeback.mp4",
+  "caption": "“stick to your day job”\n\n11 months later he sent one photo.\n\nSend this to your group chat.\n\n#groupchat #underdog #tradingbot #daytrading #storytime",
+  "cover_ms": 2300,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 20,
+  "id": "108-the-one-dollar-tip",
+  "video": "waiting/108-the-one-dollar-tip.mp4",
+  "caption": "They tipped him one dollar. “For your stocks.”\n\nHe taped it to his wall. A year later he took it back to the same window.\n\nKeep the dollar. Keep going.\n\n#motivation #underdog #kindness #tradingbot #storytime",
+  "cover_ms": 1633,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 22,
+  "id": "115-grandma",
+  "video": "waiting/115-grandma.mp4",
+  "caption": "Same bot. Same day.\n\nI changed 41 settings. She made soup.\n\nLet her work. Go make soup.\n\n#grandma #comedy #tradingbot #relatable #daytrading",
+  "cover_ms": 2033,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 25,
+  "id": "127-not-a-real-job",
+  "video": "waiting/127-not-a-real-job.mp4",
+  "caption": "They said trading isn’t a real job.\n\nGood thing @nyxBOT does it for me.\n\n#daytrading #tradingbot #trader #trading #nightdrive",
+  "cover_ms": 3600,
+  "ai_voice": false,
+  "why": "suggests it earns money, no real results yet"
+ },
+ {
+  "order": 33,
+  "id": "129-stopped-staring",
+  "video": "waiting/129-stopped-staring.mp4",
+  "caption": "POV: you stopped staring at charts.\n\n@nyxBOT does the staring now.\n\n#daytrading #tradingbot #trader #trading #sunset",
+  "cover_ms": 300,
+  "ai_voice": false,
+  "why": "silent, needs a song added in the app"
+ },
+ {
+  "order": 41,
+  "id": "112-in-coffee",
+  "video": "waiting/112-in-coffee.mp4",
+  "caption": "One day. One week. One month.\n\n$5 a cup, after fees. She drank none.\n\nWhat would you count it in?\n\n#coffee #tradingbot #algotrading #datavisualization #satisfying",
+  "cover_ms": 21767,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 45,
+  "id": "105-wrapped",
+  "video": "waiting/105-wrapped.mp4",
+  "caption": "8,190 minutes. Top word: no. Trader type: the monk.\n\nWhat would yours say?\n\n#yearinreview #recap #tradingbot #algotrading #buildinpublic",
+  "cover_ms": 1300,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 125,
+  "id": "20-the-receipt",
+  "video": "waiting/20-the-receipt.mp4",
+  "caption": "\"My bot is up.\"\n\"Show me the receipt.\"\nFine.\n\nEvery trade, every cost, the worst drop. Feelings: 0.00.\n\nNo receipt, no bragging.\n\n#tradingbot #daytrading #algotrading #buildinpublic",
+  "cover_ms": 12200,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 126,
+  "id": "07-the-number",
+  "video": "waiting/07-the-number.mp4",
+  "caption": "Every trade. Fees included. Worst drop included.\n\nNo gut feeling, no revenge trades, no \"just one more\".\n\nShe shows her work.\n\n#tradingbot #algotrading #daytrading #buildinpublic",
+  "cover_ms": 900,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ },
+ {
+  "order": 127,
+  "id": "13-the-calendar",
+  "video": "waiting/13-the-calendar.mp4",
+  "caption": "One month, every day on screen. Green days and red days.\n\nAnyone can post the green ones.\n\nWould you post your red days?\n\n#tradingbot #daytrading #algotrading #tradingjournal",
+  "cover_ms": 9600,
+  "ai_voice": false,
+  "why": "shows sample results, not real ones"
+ }
+]
