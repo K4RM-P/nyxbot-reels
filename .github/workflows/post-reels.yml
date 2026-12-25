@@ -17,8 +17,8 @@ concurrency:
   group: post-reels
 jobs:
   post:
-    # The schedule stays off until the repository variable POSTING is "on".
-    if: github.event_name == 'workflow_dispatch' || vars.POSTING == 'on'
+    # The schedule runs unless the repository variable POSTING is "off".
+    if: github.event_name == 'workflow_dispatch' || vars.POSTING != 'off'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -35,3 +35,4 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USERNAME: ${{ vars.IG_USERNAME }}
           GITHUB_TOKEN: ${{ github.token }}
+          START_DATE: "2026-12-26"

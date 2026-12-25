@@ -173,6 +173,8 @@ def main(mode, now=None):
     slot = open_slot(now)
     if mode == "schedule" and not slot:
         return print("No time slot is open now.")
+    if mode == "schedule" and f"{now:%Y-%m-%d}" < os.environ.get("START_DATE", ""):
+        return print(f"The schedule starts on {os.environ['START_DATE']}.")
     log, sha = read_log()
     if mode == "schedule" and any(dt.datetime.fromisoformat(x["at"]) >= slot for x in log if x["status"] == "posted"):
         return print(f"The {slot:%H:%M} slot is already filled.")

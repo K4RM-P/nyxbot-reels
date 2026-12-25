@@ -77,6 +77,13 @@ class Tests(unittest.TestCase):
         self.assertEqual(W.log(), [("r2", "posted"), ("r3", "posted")]); self.assertEqual(W.live, ["c0", "c1"])
         self.assertEqual(W.made[0], dict(media_type="REELS", video_url=base + "/o/r/main/videos/r2.mp4", share_to_feed="true", caption="Caption 2 “hi”\n\n#a", thumb_offset="902", is_ai_generated="true")); self.assertNotIn("is_ai_generated", W.made[1])
 
+    def test_schedule_waits_for_the_start_date(self):
+        os.environ["START_DATE"] = "2026-12-26"
+        try:
+            self.assertIn("starts on", run("schedule", dt.datetime(2026, 12, 25, 16, 3, tzinfo=pn.ZONE))); self.assertEqual(W.live, [])
+            run("schedule", dt.datetime(2026, 12, 26, 8, 3, tzinfo=pn.ZONE)); self.assertEqual(len(W.live), 1)
+        finally: del os.environ["START_DATE"]
+
     def test_schedule_fills_each_slot_once(self):
         now = dt.datetime.now(pn.ZONE); pn.SLOTS, old = (now.hour,), pn.SLOTS
         try:

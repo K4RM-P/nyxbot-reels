@@ -15,6 +15,6 @@ In Settings, Secrets and variables, Actions:
 |---|---|---|
 | Secret | `IG_ACCESS_TOKEN` | the Instagram access token |
 | Variable | `IG_USERNAME` | the Instagram name |
-| Variable | `POSTING` | `on` to run the schedule, `off` to pause |
+| Variable | `POSTING` | optional: `off` pauses the schedule |
 
 To try it: Actions, Post Reels, Run workflow. `check` publishes nothing, `once` posts one Reel.
