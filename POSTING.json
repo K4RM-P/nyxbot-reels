@@ -121,6 +121,14 @@
  },
  {
   "order": 21,
+  "id": "132-vision-board",
+  "video": "videos/132-vision-board.mp4",
+  "caption": "POV: the vision board pulled up.\n\nnyxBOT is locked in. Are you?\n\nWhich one’s on yours, left or right?\n\n#visionboard #lockedin #daytrading #tradingbot #supercars",
+  "cover_ms": 3900,
+  "ai_voice": false
+ },
+ {
+  "order": 22,
   "id": "60-meet-nyx",
   "video": "videos/60-meet-nyx.mp4",
   "caption": "Meet Nyx.\n\nExit first. You pick the mode. Home by four. One button stops everything.\n\nTrades in the dark. Shows its work. Good one to pin.\n\n#tradingbot #ai #daytrading #algotrading #buildinpublic",
@@ -128,7 +136,7 @@
   "ai_voice": false
  },
  {
-  "order": 23,
+  "order": 24,
   "id": "113-whos-driving",
   "video": "videos/113-whos-driving.mp4",
   "caption": "1. You drive. She tells you what she sees.\n2. She asks. You say yes.\n3. She drives. Your rules.\n\nAnd one red button that stops everything.\n\nWhich seat are you taking?\n\n#tradingbot #ai #automation #daytrading #algotrading",
@@ -136,7 +144,7 @@
   "ai_voice": false
  },
  {
-  "order": 25,
+  "order": 26,
   "id": "77-character-select",
   "video": "videos/77-character-select.mp4",
   "caption": "The Chaser. The Holder. The Guru. Or Nyx.\n\nWho do you play as? Be honest.\n\n#gaming #tradingbot #daytrading #tradingmemes #ai",
@@ -144,7 +152,7 @@
   "ai_voice": false
  },
  {
-  "order": 26,
+  "order": 27,
   "id": "104-dinner",
   "video": "videos/104-dinner.mp4",
   "caption": "They asked if I wanted pasta. Three times.\n\nNow she watches the chart. I pass the salt.\n\nSend this to that one friend.\n\n#worklifebalance #tradingbot #daytrading #familydinner #tradinglife",
@@ -152,7 +160,7 @@
   "ai_voice": false
  },
  {
-  "order": 28,
+  "order": 29,
   "id": "111-endless-zoom",
   "video": "videos/111-endless-zoom.mp4",
   "caption": "A city. A desk. A chart. One candle. Every price.\n\nWatch it twice. It never ends.\n\n#infinitezoom #loop #tradingbot #animation #daytrading",
@@ -160,7 +168,7 @@
   "ai_voice": false
  },
  {
-  "order": 29,
+  "order": 30,
   "id": "117-time-loop",
   "video": "videos/117-time-loop.mp4",
   "caption": "Same time. Same mistake. 46 days.\n\nThen someone said no.\n\nWhat’s your loop?\n\n#timeloop #storytime #daytrading #fomo #tradingbot",
@@ -168,7 +176,7 @@
   "ai_voice": false
  },
  {
-  "order": 30,
+  "order": 31,
   "id": "85-staff-badges",
   "video": "videos/85-staff-badges.mp4",
   "caption": "The Scout. The Judge. The Boss. The Runner. The Writer.\n\nAll of them are code.\n\nWho’s your favourite?\n\n#buildinpublic #tradingbot #ai #coding #algotrading",
@@ -176,7 +184,7 @@
   "ai_voice": false
  },
  {
-  "order": 31,
+  "order": 32,
   "id": "100-mixing-desk",
   "video": "videos/100-mixing-desk.mp4",
   "caption": "Mute FOMO. Mute hype. Mute the tips. Mute my gut.\n\nOh. There’s the plan.\n\nWhat would you mute?\n\n#tradingpsychology #musicproducer #tradingbot #daytrading #fomo",
@@ -184,7 +192,7 @@
   "ai_voice": false
  },
  {
-  "order": 32,
+  "order": 33,
   "id": "103-pov-dollar",
   "video": "videos/103-pov-dollar.mp4",
   "caption": "She picked you. Belt on. Off to work.\n\nNot every trade brings a friend home. Every trade wears a belt.\n\n#pov #stoploss #tradingbot #daytrading #moneytok",
@@ -192,7 +200,7 @@
   "ai_voice": false
  },
  {
-  "order": 33,
+  "order": 34,
   "id": "63-staring-contest",
   "video": "videos/63-staring-contest.mp4",
   "caption": "10 seconds. You vs. her.\n\nHow long did you last?\n\n#dontblink #challenge #tradingbot #ai #daytrading",
@@ -200,7 +208,7 @@
   "ai_voice": false
  },
  {
-  "order": 34,
+  "order": 35,
   "id": "89-periodic-table",
   "video": "videos/89-periodic-table.mp4",
   "caption": "FOMO + Go Big = bang.\n\nStop + Patience = stable.\n\nWhich element are you?\n\n#chemistry #tradingpsychology #tradingbot #daytrading #learntotrade",
@@ -208,7 +216,7 @@
   "ai_voice": false
  },
  {
-  "order": 36,
+  "order": 37,
   "id": "95-tug-of-war",
   "video": "videos/95-tug-of-war.mp4",
   "caption": "FOMO. Hype. Boredom. Revenge. Me.\n\nAll pulling the same way. She just let go.\n\nWho’s pulling you today?\n\n#tradingpsychology #fomo #tradingbot #daytrading #animation",
@@ -216,7 +224,7 @@
   "ai_voice": false
  },
  {
-  "order": 37,
+  "order": 38,
   "id": "66-eye-test",
   "video": "videos/66-eye-test.mp4",
   "caption": "Most people stop reading at line 3.\n\nShe reads the last one first.\n\nWhere did you stop?\n\n#eyetest #challenge #tradingbot #daytrading #ai",
@@ -224,7 +232,7 @@
   "ai_voice": false
  },
  {
-  "order": 38,
+  "order": 39,
   "id": "99-plant",
   "video": "videos/99-plant.mp4",
   "caption": "59 commits. 577 tests, all passed. One plant pot.\n\nFollow to watch her grow.\n\n#buildinpublic #coding #tradingbot #ai #timelapse",
@@ -232,7 +240,7 @@
   "ai_voice": false
  },
  {
-  "order": 39,
+  "order": 40,
   "id": "118-explained-in-crayon",
   "video": "videos/118-explained-in-crayon.mp4",
   "caption": "The market is a playground. Nyx checks the slide.\n\nSend it to someone who asks “so what IS it?”\n\n#explainlikeim5 #crayon #animation #tradingbot #investing",
@@ -240,7 +248,7 @@
   "ai_voice": false
  },
  {
-  "order": 40,
+  "order": 41,
   "id": "74-bingo",
   "video": "videos/74-bingo.mp4",
   "caption": "Count yours. I got 16.\n\nNyx got 1. It was the free space.\n\nWhat’s your score? 0 = liar.\n\n#bingo #tradingmemes #daytrading #tradingbot #relatable",
@@ -248,7 +256,7 @@
   "ai_voice": false
  },
  {
-  "order": 41,
+  "order": 42,
   "id": "38-tarot",
   "video": "videos/38-tarot.mp4",
   "caption": "XIII THE FOMO: you will buy the top.\nXVI THE TOWER: you moved the stop.\n0 THE BRO: he has a tip. Run.\n\nWhich card are you?\n\n#tradinghumor #tarot #daytrading #tradingpsychology",
@@ -256,7 +264,7 @@
   "ai_voice": false
  },
  {
-  "order": 42,
+  "order": 43,
   "id": "81-whack-a-mole",
   "video": "videos/81-whack-a-mole.mp4",
   "caption": "9 bad trades. 1 plan. Don’t hit the wrong one.\n\nWhich one keeps popping up for you?\n\n#arcade #whackamole #tradingbot #daytrading #tradingpsychology",
@@ -264,7 +272,7 @@
   "ai_voice": false
  },
  {
-  "order": 44,
+  "order": 45,
   "id": "86-wanted",
   "video": "videos/86-wanted.mp4",
   "caption": "FOMO. Revenge. Boredom. The Hot Tip.\n\n4 for 4. One still free. Any relation?\n\n#tradingpsychology #fomo #tradingbot #daytrading #tradingmemes",
@@ -272,7 +280,7 @@
   "ai_voice": false
  },
  {
-  "order": 45,
+  "order": 46,
   "id": "91-iceberg",
   "video": "videos/91-iceberg.mp4",
   "caption": "“Wait.”\n\n67 patterns, 577 tests and 18,122 lines of code sit under that one word.\n\nShe does the deep part.\n\n#buildinpublic #coding #tradingbot #algotrading #ai",
@@ -280,7 +288,7 @@
   "ai_voice": false
  },
  {
-  "order": 46,
+  "order": 47,
   "id": "97-silent-film",
   "video": "videos/97-silent-film.mp4",
   "caption": "A quiet night. A stranger. A hot tip.\n\nShe says no. Fin.\n\n#silentfilm #shortfilm #tradingbot #daytrading #tradingmemes",
@@ -288,7 +296,7 @@
   "ai_voice": false
  },
  {
-  "order": 48,
+  "order": 49,
   "id": "51-dominoes",
   "video": "videos/51-dominoes.mp4",
   "caption": "One loss. “I’ll wait.” Add more. Revenge. One more. Rent.\n\nSame loss, one stop: *clunk*.\n\nHow far does your chain go?\n\n#satisfying #dominoes #stoploss #riskmanagement #daytrading",
@@ -296,7 +304,7 @@
   "ai_voice": false
  },
  {
-  "order": 49,
+  "order": 50,
   "id": "68-boring-superhero",
   "video": "videos/68-boring-superhero.mp4",
   "caption": "Power 1: waiting.\nPower 2: refusing.\nPower 3: going home.\n\nTo be continued. 9:30 tomorrow.\n\n#comic #superhero #tradingbot #daytrading #ai",
@@ -304,7 +312,7 @@
   "ai_voice": false
  },
  {
-  "order": 50,
+  "order": 51,
   "id": "23-swipe-left",
   "video": "videos/23-swipe-left.mp4",
   "caption": "HOT TIP, 3 min old. \"My cousin says it's huge.\"\nNOPE.\n\nEvery reason she says no is a real rule. Every profile is, sadly, realistic.\n\nWhich one have you dated?\n\n#tradinghumor #daytrading #tradingbot #redflags",
@@ -312,7 +320,7 @@
   "ai_voice": false
  },
  {
-  "order": 51,
+  "order": 52,
   "id": "72-bubble-wrap",
   "video": "videos/72-bubble-wrap.mp4",
   "caption": "19 bad ideas. One plan.\n\nWhich one is yours?\n\n#satisfying #bubblewrap #tradingpsychology #tradingbot #daytrading",
@@ -320,7 +328,7 @@
   "ai_voice": false
  },
  {
-  "order": 52,
+  "order": 53,
   "id": "78-fridge-notes",
   "video": "videos/78-fridge-notes.mp4",
   "caption": "“I did 0 trades. You’re welcome.”\n\nWhat would she write you?\n\n#tradingbot #roommates #daytrading #funny #ai",
@@ -328,7 +336,7 @@
   "ai_voice": false
  },
  {
-  "order": 53,
+  "order": 54,
   "id": "82-lighthouse",
   "video": "videos/82-lighthouse.mp4",
   "caption": "Every idea wants into the harbour.\n\nMost get turned away.\n\nSome nights nobody docks. That’s fine by her.\n\n#lighthouse #tradingbot #algotrading #daytrading #nightowl",
@@ -336,7 +344,7 @@
   "ai_voice": false
  },
  {
-  "order": 54,
+  "order": 55,
   "id": "90-chess",
   "video": "videos/90-chess.mp4",
   "caption": "Me: 9 moves.\nNyx: 1. Check.\n\nHow many moves did you make today?\n\n#chess #tradingbot #daytrading #tradingpsychology #ai",
@@ -344,7 +352,7 @@
   "ai_voice": false
  },
  {
-  "order": 55,
+  "order": 56,
   "id": "96-maze",
   "video": "videos/96-maze.mp4",
   "caption": "Purple to green. No lifting your finger.\n\nFour traps: Hype, Tip, Late, YOLO. Which one got you?\n\n#maze #puzzle #tradingbot #daytrading #brainteaser",
@@ -352,7 +360,7 @@
   "ai_voice": false
  },
  {
-  "order": 56,
+  "order": 57,
   "id": "94-care-label",
   "video": "videos/94-care-label.mp4",
   "caption": "Do not chase.\nKeep size small.\nStop included.\nDo not hold overnight.\nDo not iron out a loss.\n\nWhich rule do you ignore?\n\n#tradingrules #riskmanagement #tradingbot #daytrading #learntotrade",
@@ -360,7 +368,7 @@
   "ai_voice": false
  },
  {
-  "order": 57,
+  "order": 58,
   "id": "56-how-tall",
   "video": "videos/56-how-tall.mp4",
   "caption": "If I printed my bot...\n\nTaller than me. Taller than a giraffe. Taller than the Statue of Liberty. 18,122 lines, 76.7 metres.\n\nHow tall is your project?\n\n#coding #buildinpublic #sizecomparison #tradingbot #ai",
@@ -368,7 +376,7 @@
   "ai_voice": false
  },
  {
-  "order": 58,
+  "order": 59,
   "id": "50-fifty-nos",
   "video": "videos/50-fifty-nos.mp4",
   "caption": "“just one trade?” no.\n“my cousin said” no.\n“pretty please?” no.\n“a planned setup, with a stop?” send it to the risk check.\n\nAsk her something.\n\n#tradingbot #daytrading #tradinghumor #tradingpsychology",
@@ -376,7 +384,7 @@
   "ai_voice": false
  },
  {
-  "order": 59,
+  "order": 60,
   "id": "61-heart-rate",
   "video": "videos/61-heart-rate.mp4",
   "caption": "Order filled. It dips. It dips again.\n\nMine: through the roof. Hers: 0.\n\nWhat’s yours right now?\n\n#tradingbot #daytrading #tradingpsychology #relatable #ai",
@@ -384,7 +392,7 @@
   "ai_voice": false
  },
  {
-  "order": 61,
+  "order": 62,
   "id": "35-weather-report",
   "video": "videos/35-weather-report.mp4",
   "caption": "MON: up?\nTUE: down?\nFRI: not me.\n\nNobody can predict this, so she brings an umbrella. Don’t predict. Prepare.\n\n#stockmarket #daytrading #tradingbot #stoploss",
@@ -392,7 +400,7 @@
   "ai_voice": false
  },
  {
-  "order": 62,
+  "order": 63,
   "id": "55-guilty",
   "video": "videos/55-guilty.mp4",
   "caption": "Exhibit A: it opened 4 minutes after a loss.\nExhibit B: no stop, no plan.\nExhibit C: its reason was “grrr”.\n\nGuilty. Who should she try next?\n\n#revengetrading #tradingpsychology #tradinghumor #tradingbot",
@@ -400,7 +408,7 @@
   "ai_voice": false
  },
  {
-  "order": 63,
+  "order": 64,
   "id": "93-magazine",
   "video": "videos/93-magazine.mp4",
   "caption": "Patience Weekly. Nope Magazine. Home by Four. Report Monthly.\n\nWhat’s your cover line?\n\n#magazine #tradingbot #ai #daytrading #tradingmemes",
@@ -408,7 +416,7 @@
   "ai_voice": false
  },
  {
-  "order": 65,
+  "order": 66,
   "id": "88-fortune-cookies",
   "video": "videos/88-fortune-cookies.mp4",
   "caption": "“You will buy the top. Again.”\n\nWhich one did you get?\n\n#fortunecookie #tradingmemes #daytrading #tradingbot #funny",
@@ -416,7 +424,7 @@
   "ai_voice": false
  },
  {
-  "order": 66,
+  "order": 67,
   "id": "73-bedtime-story",
   "video": "videos/73-bedtime-story.mp4",
   "caption": "Once upon a time, a stock went up.\n\nEveryone ran after it. One bot did not.\n\nSend it to someone who should be asleep.\n\n#bedtimestory #tradingbot #daytrading #tradingpsychology #cute",
@@ -424,7 +432,7 @@
   "ai_voice": false
  },
  {
-  "order": 67,
+  "order": 68,
   "id": "79-battery",
   "video": "videos/79-battery.mp4",
   "caption": "9:30: 100%.\n3:59: 1%.\n\nOne of us was fine all day.\n\nWhat’s yours at by lunch?\n\n#burnout #tradingbot #daytrading #tradingpsychology #relatable",
@@ -432,7 +440,7 @@
   "ai_voice": false
  },
  {
-  "order": 68,
+  "order": 69,
   "id": "43-fight-night",
   "video": "videos/43-fight-night.mp4",
   "caption": "FOMO. Reach: your savings. Fears: a plan.\n\nK.O. by rulebook. Who should she fight next?\n\n#tradingpsychology #fomo #tradingbot #daytrading",
@@ -440,7 +448,7 @@
   "ai_voice": false
  },
  {
-  "order": 69,
+  "order": 70,
   "id": "01-goddess-of-night",
   "video": "videos/01-goddess-of-night.mp4",
   "caption": "In the Iliad, Zeus is furious and still holds back, because he does not want to anger Night.\n\nHer name is Nyx. So I gave it to my trading bot.\n\nWhat would you have called it?\n\n#tradingbot #algotrading #greekmythology #buildinpublic",
@@ -448,7 +456,7 @@
   "ai_voice": false
  },
  {
-  "order": 70,
+  "order": 71,
   "id": "83-crossword",
   "video": "videos/83-crossword.mp4",
   "caption": "Four clues. Beat her to the answer.\n\nHow many did you get?\n\n#crossword #puzzle #tradingbot #daytrading #learntotrade",
@@ -456,7 +464,7 @@
   "ai_voice": false
  },
  {
-  "order": 72,
+  "order": 73,
   "id": "16-rejection-letters",
   "video": "videos/16-rejection-letters.mp4",
   "caption": "Dear trade, you forgot your stop-loss. We don't know you.\n\nThere are 31 places where nyxBOT can say no. These are real reasons. The letters are not.\n\nWhich one got you?\n\n#tradingbot #tradinghumor #daytrading #riskmanagement",
@@ -464,7 +472,7 @@
   "ai_voice": false
  },
  {
-  "order": 74,
+  "order": 75,
   "id": "59-577-exams",
   "video": "videos/59-577-exams.mp4",
   "caption": "Will she trade without a stop? No.\nWill she cheat if I ask nicely? No.\nWill she halt when I say halt? Yes.\n\n577 out of 577. Zero cramming.\n\n#coding #softwaretesting #tradingbot #buildinpublic #ai",
@@ -472,7 +480,7 @@
   "ai_voice": false
  },
  {
-  "order": 75,
+  "order": 76,
   "id": "69-unboxing",
   "video": "videos/69-unboxing.mp4",
   "caption": "In the box: one stop-loss, one mode dial, one off switch, one nightly report.\n\nAnd the manual. Very short read.\n\n#unboxing #tradingbot #buildinpublic #satisfying #ai",
@@ -480,7 +488,7 @@
   "ai_voice": false
  },
  {
-  "order": 76,
+  "order": 77,
   "id": "64-nesting-dolls",
   "video": "videos/64-nesting-dolls.mp4",
   "caption": "The face. The eyes. The brain. The notebook.\n\nThe smallest one is the boss.\n\nName her.\n\n#tradingbot #buildinpublic #coding #ai #satisfying",
@@ -488,7 +496,7 @@
   "ai_voice": false
  },
  {
-  "order": 77,
+  "order": 78,
   "id": "71-pit-stop",
   "video": "videos/71-pit-stop.mp4",
   "caption": "Stop. Spread. Size. Data.\n\nMiss one check and you stay in the garage.\n\nWho’s on your pit crew?\n\n#racing #tradingbot #algotrading #daytrading #ai",
@@ -496,7 +504,7 @@
   "ai_voice": false
  },
  {
-  "order": 78,
+  "order": 79,
   "id": "46-the-heist",
   "video": "videos/46-the-heist.mp4",
   "caption": "The plan:\n1. look like a setup\n2. act confident\n3. don’t mention the stop\n\nCaught. Could you sneak one past her?\n\n#tradingbot #daytrading #riskmanagement #stoploss #heist",
@@ -504,7 +512,7 @@
   "ai_voice": false
  },
  {
-  "order": 79,
+  "order": 80,
   "id": "76-how-to-draw",
   "video": "videos/76-how-to-draw.mp4",
   "caption": "Four steps.\n\n1. The entry.\n2. The stop.\n3. The target.\n4. Put the pencil down.\n\nWhich step do you skip?\n\n#learntotrade #tradingbot #daytrading #stoploss #drawing",
@@ -512,7 +520,7 @@
   "ai_voice": false
  },
  {
-  "order": 81,
+  "order": 82,
   "id": "54-nature-documentary",
   "video": "videos/54-nature-documentary.mp4",
   "caption": "“The herd has seen a green candle. It does not know why it is running.”\n\nBut look. In the dark: the Nyx.\n\nHerd or hunter?\n\n#tradinghumor #daytrading #fomo #tradingbot #naturedocumentary",
@@ -520,7 +528,7 @@
   "ai_voice": false
  },
  {
-  "order": 82,
+  "order": 83,
   "id": "39-lie-detector",
   "video": "videos/39-lie-detector.mp4",
   "caption": "“Ever trade out of anger?”\n“What’s anger?”\n\nThen it was my turn. The machine did not survive.\n\nWhat would she catch you on?\n\n#tradingpsychology #tradingbot #daytrading #tradinghumor",
@@ -528,7 +536,7 @@
   "ai_voice": false
  },
  {
-  "order": 83,
+  "order": 84,
   "id": "28-boss-level",
   "video": "videos/28-boss-level.mp4",
   "caption": "Final boss: me, at 2 PM, moving the stop “just a little”.\n\nWhat’s your final boss?\n\n#tradingpsychology #tradingbot #pixelart #daytrading #gamedev",
@@ -536,7 +544,7 @@
   "ai_voice": false
  },
  {
-  "order": 84,
+  "order": 85,
   "id": "42-trader-dictionary",
   "video": "videos/42-trader-dictionary.mp4",
   "caption": "“I’m in it long term now”: the trade went red.\n“Small position”: it was not.\n\nAdd a word in the comments.\n\n#tradinghumor #daytrading #stockmarket #tradingpsychology",
@@ -544,7 +552,7 @@
   "ai_voice": false
  },
  {
-  "order": 85,
+  "order": 86,
   "id": "22-ten-seconds-left",
   "video": "videos/22-ten-seconds-left.mp4",
   "caption": "3:59:50. Your hands are shaking. Hers don't exist.\n\nnyxBOT closes everything before the market does and holds nothing overnight.\n\nDid you check your open trades?\n\n#daytrading #tradingbot #marketclose #tradingpsychology",
@@ -552,7 +560,7 @@
   "ai_voice": false
  },
  {
-  "order": 86,
+  "order": 87,
   "id": "67-safety-card",
   "video": "videos/67-safety-card.mp4",
   "caption": "This trade has three exits.\n\nOne if she’s wrong. One if she’s right. One if it’s just boring.\n\nNo exit? No take-off.\n\n#tradingbot #daytrading #riskmanagement #learntotrade #aviation",
@@ -560,7 +568,7 @@
   "ai_voice": false
  },
  {
-  "order": 87,
+  "order": 88,
   "id": "53-shell-game",
   "video": "videos/53-shell-game.mp4",
   "caption": "Which cup? Comment before she lifts.\n\nNyx doesn’t guess. She looks under all 3.\n\n#shellgame #tradingbot #daytrading #challenge",
@@ -568,7 +576,7 @@
   "ai_voice": false
  },
  {
-  "order": 88,
+  "order": 89,
   "id": "57-the-seal",
   "video": "videos/57-the-seal.mp4",
   "caption": "Risk check passed. Signed. Locked.\n\nThen someone adds two zeros.\n\nSeal broken. Order refused. Even from me.\n\n#tradingbot #cybersecurity #algotrading #buildinpublic",
@@ -576,7 +584,7 @@
   "ai_voice": false
  },
  {
-  "order": 89,
+  "order": 90,
   "id": "62-metro-map",
   "video": "videos/62-metro-map.mp4",
   "caption": "Data. Pattern. Score. Risk. Order. Home.\n\nMost trains get cancelled at the fourth stop.\n\nMind the stop.\n\n#tradingbot #algotrading #infographic #buildinpublic #daytrading",
@@ -584,7 +592,7 @@
   "ai_voice": false
  },
  {
-  "order": 91,
+  "order": 92,
   "id": "47-off-switch",
   "video": "videos/47-off-switch.mp4",
   "caption": "What if she goes rogue? There’s a switch.\n\nOrders cancelled. Positions closed. Locked until I say so.\n\nShe trades. I hold the switch.\n\n#tradingbot #aitrading #killswitch #riskmanagement",
@@ -592,7 +600,7 @@
   "ai_voice": false
  },
  {
-  "order": 93,
+  "order": 94,
   "id": "33-the-elevator",
   "video": "videos/33-the-elevator.mp4",
   "caption": "A losing trade is an elevator going down.\n\nShe picks her floor before she gets in. Which floor do you get off at?\n\n#stoploss #riskmanagement #daytrading #tradingpsychology",
@@ -600,7 +608,7 @@
   "ai_voice": false
  },
  {
-  "order": 94,
+  "order": 95,
   "id": "05-do-not-press",
   "video": "videos/05-do-not-press.mp4",
   "caption": "One button. Every order cancelled, every position closed.\n\nnyxBOT writes HALTED to disk before it does anything else, so a crash cannot undo it. And it will not start again until a person clears it.\n\nEvery bot has a start button. Ask about the other one.\n\n#tradingbot #riskmanagement #algotrading #buildinpublic",
@@ -608,7 +616,7 @@
   "ai_voice": false
  },
  {
-  "order": 95,
+  "order": 96,
   "id": "36-take-the-exit",
   "video": "videos/36-take-the-exit.mp4",
   "caption": "“In 200 feet, take the exit.”\n“Nah, it’ll bounce.”\n\nShe sets the exit before she drives. Where’s yours?\n\n#stoploss #riskmanagement #daytrading #tradinghumor",
@@ -616,7 +624,7 @@
   "ai_voice": false
  },
  {
-  "order": 96,
+  "order": 97,
   "id": "52-spot-the-difference",
   "video": "videos/52-spot-the-difference.mp4",
   "caption": "One difference. Five counts.\n\nTop picture: hope. Bottom picture: a plan.\n\nHow many seconds did it take you?\n\n#spotthedifference #puzzle #daytrading #stoploss",
@@ -624,7 +632,7 @@
   "ai_voice": false
  },
  {
-  "order": 97,
+  "order": 98,
   "id": "41-marble-run",
   "video": "videos/41-marble-run.mp4",
   "caption": "15 trade ideas roll in.\nEvery gate can say no.\n\nWatch the violet one. Which gate gets your trades?\n\n#satisfying #marblerun #tradingbot #daytrading #riskmanagement",
@@ -632,7 +640,7 @@
   "ai_voice": false
  },
  {
-  "order": 98,
+  "order": 99,
   "id": "49-x-ray",
   "video": "videos/49-x-ray.mp4",
   "caption": "Stop-loss? Not found.\nA reason? Not found.\nA plan? Not found.\nVibes? Full.\n\nBag removed. Scan your last trade. Honestly.\n\n#daytrading #tradingpsychology #tradingbot #hottip",
@@ -640,7 +648,7 @@
   "ai_voice": false
  },
  {
-  "order": 99,
+  "order": 100,
   "id": "19-lights-out",
   "video": "videos/19-lights-out.mp4",
   "caption": "Bad day at work? Stay late. That works in an office. In trading it is how accounts disappear.\n\nnyxBOT has a daily loss limit. When she hits it, the lights go off until tomorrow.\n\nWhen did you last walk away on time?\n\n#tradingpsychology #riskmanagement #tradingbot #revengetrading",
@@ -648,7 +656,7 @@
   "ai_voice": false
  },
  {
-  "order": 101,
+  "order": 102,
   "id": "26-job-interview",
   "video": "videos/26-job-interview.mp4",
   "caption": "“Biggest weakness?”\n“I follow rules.”\n\nShe answered five questions and got the job. What would you ask her?\n\n#tradingbot #buildinpublic #daytrading #jobinterview",
@@ -656,7 +664,7 @@
   "ai_voice": false
  },
  {
-  "order": 103,
+  "order": 104,
   "id": "04-she-says-no",
   "video": "videos/04-she-says-no.mp4",
   "caption": "Before nyxBOT can place a trade, it has to survive the risk manager. There are 31 places in that code where the answer can be no.\n\nIf it passes, it gets sealed. Change one number after that and it is refused.\n\nWould your last trade get past her?\n\n#riskmanagement #tradingbot #algotrading #daytrading",
@@ -664,7 +672,7 @@
   "ai_voice": false
  },
  {
-  "order": 104,
+  "order": 105,
   "id": "48-group-chat-karaoke",
   "video": "videos/48-group-chat-karaoke.mp4",
   "caption": "“i bought the top and i know, i know”\n\nTrack 4 is Nyx. She has one line.\n\nTag the friend who sings this.\n\n#fomo #tradinghumor #daytrading #karaoke",
@@ -672,7 +680,7 @@
   "ai_voice": false
  },
  {
-  "order": 105,
+  "order": 106,
   "id": "31-museum",
   "video": "videos/31-museum.mp4",
   "caption": "THE STOP HE MOVED, “just a little”.\nMedium: hope on canvas.\n\nWhich painting is yours? Tag the artist.\n\n#tradinghumor #tradingpsychology #daytrading #tradingbot",
@@ -680,7 +688,7 @@
   "ai_voice": false
  },
  {
-  "order": 106,
+  "order": 107,
   "id": "44-launch-scrubbed",
   "video": "videos/44-launch-scrubbed.mp4",
   "caption": "SETUP: go.\nSTOP: go.\nDATA: go.\nSPREAD: no go.\n\nLaunch scrubbed. One no is enough. Would you have launched it?\n\n#tradingbot #riskmanagement #daytrading #algotrading",
@@ -688,7 +696,7 @@
   "ai_voice": false
  },
  {
-  "order": 107,
+  "order": 108,
   "id": "37-not-a-slot-machine",
   "video": "videos/37-not-a-slot-machine.mp4",
   "caption": "PULL. PULL. PULL!!!!\n\nShe unplugged it.\n\nRules, not reels. Tag the friend who says “one more”.\n\n#tradingpsychology #overtrading #daytrading #tradingbot",
@@ -696,7 +704,7 @@
   "ai_voice": false
  },
  {
-  "order": 108,
+  "order": 109,
   "id": "21-search-history",
   "video": "videos/21-search-history.mp4",
   "caption": "\"why did my bot do nothing\"\nTop answer: nothing was good enough.\n\nWhat would you ask her? Type it below, I'll answer the best ones.\n\n#tradingbot #buildinpublic #tradinghumor #algotrading",
@@ -704,7 +712,7 @@
   "ai_voice": false
  },
  {
-  "order": 109,
+  "order": 110,
   "id": "03-buy-or-sell",
   "video": "videos/03-buy-or-sell.mp4",
   "caption": "You had three seconds. What did you pick?\n\nnyxBOT refuses any trade without a stop-loss. No clean stop, no trade.\n\nComment BUY, SELL or NOTHING.\n\n#daytrading #tradingbot #stockmarket #chartpatterns",
@@ -712,7 +720,7 @@
   "ai_voice": false
  },
  {
-  "order": 110,
+  "order": 111,
   "id": "18-she-needs-permission",
   "video": "videos/18-she-needs-permission.mp4",
   "caption": "She finds it. She asks. You decide.\n\nIn semi mode nyxBOT sends you the trade with Approve and Skip. If you approve, the risk rules check it one more time.\n\nALERT, SEMI or AUTO: which one would you pick?\n\n#pov #tradingbot #daytrading #algotrading",
@@ -720,7 +728,7 @@
   "ai_voice": false
  },
  {
-  "order": 111,
+  "order": 112,
   "id": "45-bad-trade-recipe",
   "video": "videos/45-bad-trade-recipe.mp4",
   "caption": "1 hot tip, from a stranger\n2 cups of FOMO\n0 stop-losses\nA pinch of “just this once”\n\nServes: nobody. Send this to a bad cook.\n\n#tradinghumor #daytrading #stoploss #recipe",
@@ -728,7 +736,7 @@
   "ai_voice": false
  },
  {
-  "order": 112,
+  "order": 113,
   "id": "29-security-footage",
   "video": "videos/29-security-footage.mp4",
   "caption": "6 hours of footage.\nOne fly. One blink. One trade.\n\nBoring is the strategy. How many trades did you take today?\n\n#tradingbot #overtrading #daytrading #tradingpsychology",
@@ -736,7 +744,7 @@
   "ai_voice": false
  },
  {
-  "order": 113,
+  "order": 114,
   "id": "34-departures",
   "video": "videos/34-departures.mp4",
   "caption": "09:41 LATE CHASE: CANCELLED\n10:12 HOT TIP: CANCELLED\n12:05 FOMO: CANCELLED\n\nNo exit row, no takeoff. Was your last trade cleared to fly?\n\n#tradingbot #daytrading #tradingpsychology #riskmanagement",
@@ -744,7 +752,7 @@
   "ai_voice": false
  },
  {
-  "order": 114,
+  "order": 115,
   "id": "10-boot",
   "video": "videos/10-boot.mp4",
   "caption": "21 checks. 21 passes. Then she opens her eyes.\n\nTrades in the dark. Shows its work.\n\n#tradingbot #algotrading #buildinpublic #terminal",
@@ -752,7 +760,7 @@
   "ai_voice": false
  },
  {
-  "order": 115,
+  "order": 116,
   "id": "24-what-she-sees",
   "video": "videos/24-what-she-sees.mp4",
   "caption": "You saw a chart. She saw a decision.\n\nPattern, stop-loss, fresh data, spread, room for one more trade. On every bar, for the whole list.\n\nWhat do you check first?\n\n#chartpatterns #tradingbot #daytrading #algotrading",
@@ -760,7 +768,7 @@
   "ai_voice": false
  },
  {
-  "order": 116,
+  "order": 117,
   "id": "02-day-one",
   "video": "videos/02-day-one.mp4",
   "caption": "32 days. 59 commits. 18,122 lines. 577 tests.\n\nI built nyxBOT with AI. The AI writes fast, so the rules have to be stricter than the code.\n\nFollow along. Day 33 is next.\n\n#buildinpublic #tradingbot #codingwithai #algotrading",
@@ -768,7 +776,7 @@
   "ai_voice": false
  },
  {
-  "order": 117,
+  "order": 118,
   "id": "25-ultramax",
   "video": "videos/25-ultramax.mp4",
   "caption": "PASSIVE. AMBIENT. MEDIUM. AGGRESSIVE. ULTRAMAX.\n\nThe top two are for practice only. The code refuses them with real money.\n\nWhich one are you? Be honest.\n\n#riskmanagement #tradingbot #daytrading #algotrading",
@@ -776,7 +784,7 @@
   "ai_voice": false
  },
  {
-  "order": 118,
+  "order": 119,
   "id": "32-nutrition-facts",
   "video": "videos/32-nutrition-facts.mp4",
   "caption": "Feelings: 0 g.\nWays to say no: 31.\nOvernight trades: 0.\n\nWarning: may cause boredom. That’s the point.\n\nSave this and read the label on yours.\n\n#tradingbot #algotrading #daytrading #riskmanagement",
@@ -784,7 +792,7 @@
   "ai_voice": false
  },
  {
-  "order": 119,
+  "order": 120,
   "id": "27-the-nightly-nyx",
   "video": "videos/27-the-nightly-nyx.mp4",
   "caption": "LOCAL BOT DOES NOTHING. AGAIN.\n\nShe writes a report every night, even on the boring days. Drop tomorrow’s headline in the comments.\n\n#tradingbot #algotrading #buildinpublic #tradinghumor",
@@ -792,7 +800,7 @@
   "ai_voice": false
  },
  {
-  "order": 120,
+  "order": 121,
   "id": "15-i-tried-to-cheat",
   "video": "videos/15-i-tried-to-cheat.mp4",
   "caption": "She approved 10 shares. I changed it to 1,000.\n\nEvery approved trade gets a seal. Change one number and the seal breaks.\n\nWhat should I try next? Best idea gets a Reel.\n\n#tradingbot #cybersecurity #algotrading #buildinpublic",
@@ -800,7 +808,7 @@
   "ai_voice": false
  },
  {
-  "order": 121,
+  "order": 122,
   "id": "06-you-vs-her",
   "video": "videos/06-you-vs-her.mp4",
   "caption": "Same trade, same loss, two very different mornings.\n\nThe bot takes the stop and goes back to waiting. The person who built it wants to double down.\n\nSo she gets the buttons, and I get the off switch.\n\n#tradingpsychology #daytrading #tradingbot #revengetrading",
@@ -808,7 +816,7 @@
   "ai_voice": false
  },
  {
-  "order": 122,
+  "order": 123,
   "id": "14-three-locks",
   "video": "videos/14-three-locks.mp4",
   "caption": "To let nyxBOT touch real money I have to type it, flip a second switch in a different place, and then type the words TRADE LIVE. Every time.\n\nThen she checks the account herself.\n\nIt should be hard to risk real money.\n\n#tradingbot #riskmanagement #algotrading #buildinpublic",
@@ -816,7 +824,7 @@
   "ai_voice": false
  },
  {
-  "order": 123,
+  "order": 124,
   "id": "09-sixty-seven",
   "video": "videos/09-sixty-seven.mp4",
   "caption": "Hammer. Morning star. Three black crows. Bull flag. nyxBOT looks for 67 chart patterns, and yes, the number really is 67.\n\nHow many can you name without scrolling back?\n\n#chartpatterns #candlesticks #tradingbot #daytrading",
@@ -824,7 +832,7 @@
   "ai_voice": false
  },
  {
-  "order": 124,
+  "order": 125,
   "id": "08-already-losing",
   "video": "videos/08-already-losing.mp4",
   "caption": "You click buy and you are already down. That is the spread. Then comes slippage. Then fees.\n\nnyxBOT adds up all three, and skips trades where the cost would eat the win.\n\nSave this for your next trade.\n\n#daytrading #tradingtips #tradingbot #investing101",
@@ -832,7 +840,7 @@
   "ai_voice": false
  },
  {
-  "order": 125,
+  "order": 126,
   "id": "11-855-years",
   "video": "videos/11-855-years.mp4",
   "caption": "2,155,500 simulated trades. If you took 10 trades every market day, you would need 855 years to do the same.\n\nThey are simulated, not real. That is the point: practice first, money last.\n\nHow many trades did you practice before your first real one?\n\n#backtesting #tradingbot #algotrading #daytrading",
@@ -840,7 +848,7 @@
   "ai_voice": false
  },
  {
-  "order": 126,
+  "order": 127,
   "id": "12-day-in-her-life",
   "video": "videos/12-day-in-her-life.mp4",
   "caption": "Watchlist. Bell. Every bar. Everything closed before the end of the day. Report after dark.\n\nNo coffee, no lunch, no opinions.\n\nWhat does your trading day look like?\n\n#dayinthelife #tradingbot #daytrading #buildinpublic",
