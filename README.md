@@ -1,6 +1,6 @@
 # nyxBOT Reels
 
-The Reels for nyxBOT's Instagram, and the schedule that posts them: 8am, 10am, 12pm, 2pm and 4pm Toronto time.
+The Reels for nyxBOT's Instagram, and the schedule that posts them: every two hours, day and night, Toronto time.
 
 * `videos/`: the Reels the schedule posts
 * `waiting/` and `WAITING.json`: Reels the schedule does not post, with the reason for each
