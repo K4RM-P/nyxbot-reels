@@ -78,11 +78,11 @@ class Tests(unittest.TestCase):
         self.assertEqual(W.made[0], dict(media_type="REELS", video_url=base + "/o/r/main/videos/r2.mp4", share_to_feed="true", caption="Caption 2 “hi”\n\n#a", thumb_offset="902", is_ai_generated="true")); self.assertNotIn("is_ai_generated", W.made[1])
 
     def test_schedule_waits_for_the_start_date(self):
-        os.environ["START"] = "2026-12-25T20:00"
+        os.environ["START_DATE"] = "2026-12-26"
         try:
-            self.assertIn("starts on", run("schedule", dt.datetime(2026, 12, 25, 19, 40, tzinfo=pn.ZONE))); self.assertEqual(W.live, [])
-            run("schedule", dt.datetime(2026, 12, 25, 20, 3, tzinfo=pn.ZONE)); self.assertEqual(len(W.live), 1)
-        finally: del os.environ["START"]
+            self.assertIn("starts on", run("schedule", dt.datetime(2026, 12, 25, 16, 3, tzinfo=pn.ZONE))); self.assertEqual(W.live, [])
+            run("schedule", dt.datetime(2026, 12, 26, 8, 3, tzinfo=pn.ZONE)); self.assertEqual(len(W.live), 1)
+        finally: del os.environ["START_DATE"]
 
     def test_schedule_fills_each_slot_once(self):
         now = dt.datetime.now(pn.ZONE); pn.SLOTS, old = (now.hour,), pn.SLOTS
@@ -93,8 +93,7 @@ class Tests(unittest.TestCase):
     def test_slots_follow_toronto_clock(self):
         for day in ((2026, 1, 5), (2026, 7, 6)):
             at = lambda h, m: pn.open_slot(dt.datetime(*day, h, m, tzinfo=pn.ZONE))
-            for h in range(0, 24, 2):
-                self.assertEqual(at(h, 3).hour, h); self.assertEqual(at(h, 33).hour, h); self.assertEqual(at(h + 1, 40).hour, h); self.assertIsNone(at(h + 1, 55))
+            self.assertIsNone(at(7, 59)); self.assertEqual(at(8, 3).hour, 8); self.assertEqual(at(9, 40).hour, 8); self.assertEqual(at(10, 3).hour, 10); self.assertEqual(at(17, 0).hour, 16); self.assertIsNone(at(18, 0))
 
     def test_answer_lost_after_publishing_is_not_posted_twice(self):
         W.publish = "lost"

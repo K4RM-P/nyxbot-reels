@@ -1,8 +1,8 @@
 name: Post Reels
 on:
   schedule:
-    # Every two hours, day and night, on the even hours in Toronto. The :33 runs only act if the :03 run was missed.
-    - cron: "3,33 */2 * * *"
+    # 8am, 10am, 12pm, 2pm and 4pm in Toronto. The :33 runs only act if the :03 run was missed.
+    - cron: "3,33 8,10,12,14,16 * * *"
       timezone: "America/Toronto"
   workflow_dispatch:
     inputs:
@@ -35,4 +35,4 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USERNAME: ${{ vars.IG_USERNAME }}
           GITHUB_TOKEN: ${{ github.token }}
-          START: "2026-12-25T20:00"
+          START_DATE: "2026-12-26"

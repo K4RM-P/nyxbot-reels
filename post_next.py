@@ -10,7 +10,7 @@ Instagram fetches the video from its link.
 import base64, datetime as dt, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 
-ZONE, SLOTS, SLOT_OPEN = ZoneInfo("America/Toronto"), range(0, 24, 2), dt.timedelta(minutes=110)
+ZONE, SLOTS, SLOT_OPEN = ZoneInfo("America/Toronto"), (8, 10, 12, 14, 16), dt.timedelta(minutes=110)
 # Tokens from "API setup with Unified login" work on the first address, tokens from "Instagram login" on the second.
 UNIFIED = os.environ.get("UNIFIED_URL", "https://graph.facebook.com/v27.0")
 INSTAGRAM = os.environ.get("INSTAGRAM_URL", "https://graph.instagram.com/v27.0")
@@ -173,8 +173,8 @@ def main(mode, now=None):
     slot = open_slot(now)
     if mode == "schedule" and not slot:
         return print("No time slot is open now.")
-    if mode == "schedule" and f"{now:%Y-%m-%dT%H:%M}" < os.environ.get("START", ""):
-        return print(f"The schedule starts on {os.environ['START']}.")
+    if mode == "schedule" and f"{now:%Y-%m-%d}" < os.environ.get("START_DATE", ""):
+        return print(f"The schedule starts on {os.environ['START_DATE']}.")
     log, sha = read_log()
     if mode == "schedule" and any(dt.datetime.fromisoformat(x["at"]) >= slot for x in log if x["status"] == "posted"):
         return print(f"The {slot:%H:%M} slot is already filled.")
