@@ -116,7 +116,7 @@ def find_channels():
 
 def buffer_posts(channel, status, since=None):
     q = """query($i: PostsInput!, $a: String) { posts(first: 50, after: $a, input: $i) {
-        pageInfo { hasNextPage endCursor } edges { node { id text dueAt status error { message } } } } }"""
+        pageInfo { hasNextPage endCursor } edges { node { id text dueAt status externalLink error { message } } } } }"""
     where, after, out = {"channelIds": [channel["id"]], "status": status}, None, []
     if since:
         where["startDate"] = stamp(since)
@@ -201,6 +201,7 @@ def settle(log, channel, now, problems):
         p = next((p for p in seen if p["id"] == r["post"]), None)
         if p and p["status"] == "sent":
             r["status"] = "sent"
+            print(f"{channel['service']}: published {r['id']} {p.get('externalLink') or ''}")
         elif p and p["status"] == "error":
             r["status"] = "failed"
             problems.append(f"{channel['service']}: {r['id']} was not published: {(p['error'] or {}).get('message')}. To try again, delete its entry in {LOG}.")

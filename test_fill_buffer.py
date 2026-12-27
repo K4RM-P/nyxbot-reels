@@ -93,6 +93,7 @@ class Tests(unittest.TestCase):
     def test_second_fill_adds_nothing_then_tops_up(self):
         run("fill"); run("fill"); self.assertEqual(len(W.made), 10)
         for p in W.posts[:4]: p["status"] = "sent"
+        self.assertIn("published r02", run("check")); self.assertEqual(W.log()[0]["status"], "scheduled")
         run("fill", NOW + dt.timedelta(days=1)); self.assertEqual(len(W.made), 14)
         self.assertEqual(len({m["dueAt"] for m in W.made}), 14); self.assertEqual(len({m["text"] for m in W.made}), 14)
         self.assertEqual([r["status"] for r in W.log()][:5], ["sent"] * 4 + ["scheduled"])
