@@ -114,12 +114,10 @@ def find_channels():
     return found, wrong
 
 
-def buffer_posts(channel, status, since=None):
+def buffer_posts(channel, status):
     q = """query($i: PostsInput!, $a: String) { posts(first: 50, after: $a, input: $i) {
         pageInfo { hasNextPage endCursor } edges { node { id text dueAt status externalLink error { message } } } } }"""
     where, after, out = {"channelIds": [channel["id"]], "status": status}, None, []
-    if since:
-        where["startDate"] = stamp(since)
     while True:
         d = ask(q, i={"organizationId": channel["org"], "filter": where}, a=after)["posts"]
         out += [e["node"] for e in d["edges"]]
@@ -189,8 +187,8 @@ def settle(log, channel, now, problems):
     waiting = buffer_posts(channel, ["scheduled", "sending"])
     mine = [r for r in log.rows if r["service"] == channel["service"]]
     active = [r for r in mine if r["status"] in ("creating", "scheduled")]
-    since = min([moment(r["due"]) for r in active] + [now]) - dt.timedelta(days=2)
-    seen = waiting + (buffer_posts(channel, ["sent", "error"], since) if active else [])
+    # No date filter: Buffer's startDate hid a post that had just gone out.
+    seen = waiting + (buffer_posts(channel, ["sent", "error", "draft", "needs_approval"]) if active else [])
     for r in active:
         if r["status"] == "creating":  # a run died before it heard back
             hit = next((p for p in seen if p["dueAt"] and moment(p["dueAt"]) == moment(r["due"])), None)
@@ -199,6 +197,8 @@ def settle(log, channel, now, problems):
                 continue
             r.update(status="scheduled", post=hit["id"])
         p = next((p for p in seen if p["id"] == r["post"]), None)
+        if not p or p["status"] not in ("scheduled", "sending", "sent", "error"):
+            print(f"{channel['service']}: {r['id']} is {'a ' + p['status'] if p else 'missing'} in Buffer (post {r['post']}). It is not scheduled again.")
         if p and p["status"] == "sent":
             r["status"] = "sent"
             print(f"{channel['service']}: published {r['id']} {p.get('externalLink') or ''}")

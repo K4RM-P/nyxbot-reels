@@ -137,6 +137,9 @@ class Tests(unittest.TestCase):
         with self.assertRaisesRegex(fb.Stop, "bad login"): run("fill")
         n = len(W.made); run("fill"); self.assertEqual(len(W.made), n); self.assertEqual(W.log()[0]["status"], "failed")
 
+    def test_post_deleted_in_buffer_is_mentioned_and_not_repeated(self):
+        run("once"); W.posts.clear(); self.assertIn("r02 is missing", run("fill")); self.assertEqual(sum("Caption 2 " in m["text"] for m in W.made), 1)
+
     def test_one_bad_channel_does_not_stop_the_others(self):
         W.channels = [channel("instagram", isDisconnected=True), channel("tiktok")]
         with self.assertRaisesRegex(fb.Stop, "Reconnect"): run("fill")
