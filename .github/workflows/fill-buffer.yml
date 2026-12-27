@@ -1,6 +1,9 @@
 name: Fill Buffer
 on:
-  # The daily schedule is added once one real Reel has gone out correctly.
+  schedule:
+    # Buffer holds two days of Reels, so a late or missed run does no harm.
+    - cron: "17 5,11,17,21 * * *"
+      timezone: "America/Toronto"
   workflow_dispatch:
     inputs:
       mode:

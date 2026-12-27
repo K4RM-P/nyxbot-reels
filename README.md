@@ -16,5 +16,5 @@ In Settings, Secrets and variables, Actions:
 | Secret | `BUFFER_API_KEY` | from https://publish.buffer.com/settings/api, allowed to read the account, read and write posts, and read and write assets |
 | Variable | `IG_USERNAME` | the Instagram name |
 
-To run it: Actions, Fill Buffer, Run workflow. `check` changes nothing, `once` schedules one Reel, `fill` tops up every channel.
+It runs by itself four times a day. To run it by hand: Actions, Fill Buffer, Run workflow. `check` changes nothing, `once` schedules one Reel, `fill` tops up every channel.
 To stop posting: pause the queue in Buffer, and disable the Fill Buffer workflow.
