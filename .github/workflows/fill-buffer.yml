@@ -1,0 +1,32 @@
+name: Fill Buffer
+on:
+  # The daily schedule is added once one real Reel has gone out correctly.
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check changes nothing. once schedules one Reel on Instagram in ten minutes. fill tops up every channel."
+        type: choice
+        options: [check, once, fill]
+        default: check
+permissions:
+  contents: write # only to update SCHEDULED.json
+concurrency:
+  group: fill-buffer
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /fill_buffer.py
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+          persist-credentials: false
+      - run: python3 fill_buffer.py "$MODE"
+        env:
+          MODE: ${{ inputs.mode || 'fill' }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
+          GITHUB_TOKEN: ${{ github.token }}
