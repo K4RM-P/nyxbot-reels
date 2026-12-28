@@ -1,0 +1,30 @@
+name: Reel stats
+on:
+  workflow_dispatch:
+    inputs:
+      cert:
+        description: "Base64 of a PEM certificate. The numbers are encrypted for it, because this log is public."
+        required: true
+permissions:
+  contents: read
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /fill_buffer.py
+            /stats.py
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+          persist-credentials: false
+      - run: |
+          printf %s "$CERT" | base64 -d > /tmp/cert.pem
+          python3 stats.py > /tmp/stats.json
+          openssl smime -encrypt -aes256 -binary -outform PEM -in /tmp/stats.json /tmp/cert.pem
+        env:
+          CERT: ${{ inputs.cert }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
