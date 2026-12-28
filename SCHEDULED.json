@@ -24,28 +24,28 @@
   "id": "125-my-bot-fired-me",
   "service": "instagram",
   "due": "2026-12-28T13:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "post": "6b3155ab7b4f623d928badf6"
  },
  {
   "id": "130-2027-trading-arc",
   "service": "instagram",
   "due": "2026-12-28T15:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "post": "6b3155adff2c8162da7ce2c0"
  },
  {
   "id": "121-no-school",
   "service": "instagram",
   "due": "2026-12-28T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "post": "6b3155af463a1e36787ed691"
  },
  {
   "id": "101-will-it-escape",
   "service": "instagram",
   "due": "2026-12-28T19:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "post": "6b3155b2cd21efd262ad45b4"
  },
  {
@@ -89,5 +89,33 @@
   "due": "2026-12-29T21:00:00.000Z",
   "status": "scheduled",
   "post": "6b31c4f765381f754b7ad0d7"
+ },
+ {
+  "id": "126-the-view",
+  "service": "instagram",
+  "due": "2026-12-30T13:00:00.000Z",
+  "status": "creating",
+  "post": null
+ },
+ {
+  "id": "102-hydraulic-press",
+  "service": "instagram",
+  "due": "2026-12-30T15:00:00.000Z",
+  "status": "creating",
+  "post": null
+ },
+ {
+  "id": "132-vision-board",
+  "service": "instagram",
+  "due": "2026-12-30T17:00:00.000Z",
+  "status": "creating",
+  "post": null
+ },
+ {
+  "id": "60-meet-nyx",
+  "service": "instagram",
+  "due": "2026-12-30T19:00:00.000Z",
+  "status": "creating",
+  "post": null
  }
 ]
