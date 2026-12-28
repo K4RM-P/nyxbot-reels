@@ -94,28 +94,28 @@
   "id": "126-the-view",
   "service": "instagram",
   "due": "2026-12-30T13:00:00.000Z",
-  "status": "creating",
-  "post": null
+  "status": "scheduled",
+  "post": "6b32cb5cb3ada33986870555"
  },
  {
   "id": "102-hydraulic-press",
   "service": "instagram",
   "due": "2026-12-30T15:00:00.000Z",
-  "status": "creating",
-  "post": null
+  "status": "scheduled",
+  "post": "6b32cb5eb3ada33986870557"
  },
  {
   "id": "132-vision-board",
   "service": "instagram",
   "due": "2026-12-30T17:00:00.000Z",
-  "status": "creating",
-  "post": null
+  "status": "scheduled",
+  "post": "6b32cb60bea326270004a583"
  },
  {
   "id": "60-meet-nyx",
   "service": "instagram",
   "due": "2026-12-30T19:00:00.000Z",
-  "status": "creating",
-  "post": null
+  "status": "scheduled",
+  "post": "6b32cb6161da62bb5d3187e8"
  }
 ]
