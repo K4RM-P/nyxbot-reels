@@ -10,14 +10,14 @@
   "id": "122-how-tall-you-are",
   "service": "instagram",
   "due": "2026-12-27T19:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "post": "6b3155a465381f754b4e7b81"
  },
  {
   "id": "128-the-trader-sleeps",
   "service": "instagram",
   "due": "2026-12-27T21:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "post": "6b3155a8463a1e36787ecc0e"
  },
  {
@@ -75,5 +75,19 @@
   "due": "2026-12-29T17:00:00.000Z",
   "status": "scheduled",
   "post": "6b3155bc099bea9d0323629c"
+ },
+ {
+  "id": "114-marble-race",
+  "service": "instagram",
+  "due": "2026-12-29T19:00:00.000Z",
+  "status": "creating",
+  "post": null
+ },
+ {
+  "id": "107-group-chat-comeback",
+  "service": "instagram",
+  "due": "2026-12-29T21:00:00.000Z",
+  "status": "creating",
+  "post": null
  }
 ]
