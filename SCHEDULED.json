@@ -129,21 +129,21 @@
   "id": "113-whos-driving",
   "service": "instagram",
   "due": "2026-12-31T13:00:00.000Z",
-  "status": "creating",
-  "post": null
+  "status": "scheduled",
+  "post": "6b33f568ee76f8b08e11cdb4"
  },
  {
   "id": "115-grandma",
   "service": "instagram",
   "due": "2026-12-31T15:00:00.000Z",
-  "status": "creating",
-  "post": null
+  "status": "scheduled",
+  "post": "6b33f56fee76f8b08e11d162"
  },
  {
   "id": "77-character-select",
   "service": "instagram",
   "due": "2026-12-31T17:00:00.000Z",
-  "status": "creating",
-  "post": null
+  "status": "scheduled",
+  "post": "6b33f5748c7ad6599fe00080"
  }
 ]
