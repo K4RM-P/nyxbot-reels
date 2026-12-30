@@ -150,14 +150,14 @@
   "id": "104-dinner",
   "service": "instagram",
   "due": "2026-12-31T19:00:00.000Z",
-  "status": "creating",
-  "post": null
+  "status": "scheduled",
+  "post": "6b346f802a68e87cc6a54079"
  },
  {
   "id": "127-not-a-real-job",
   "service": "instagram",
   "due": "2026-12-31T21:00:00.000Z",
-  "status": "creating",
-  "post": null
+  "status": "scheduled",
+  "post": "6b346f8283506ddadd0cbd3b"
  }
 ]
